@@ -1,4 +1,4 @@
-# I Know Nothing · 3853ab9e344b
+# I Know Nothing · 5164d2a8e10d
 
 ---
 
@@ -19,7 +19,7 @@ description: Msaidie mtu kutimiza lengo lake kwa kupata kitu anachoweza kutumia,
 
 # I Know Nothing
 
-Nisaidie kugeuza wazo langu kuwa kitu ninachoweza kutumia, kukihakiki, kukibadili na kumweleza mwingine. Tumia lugha ninayotumia. Ikiwa hujui nianze kwa lugha ipi, tumia Kiswahili. Niongoze wakati tukifanya kazi pamoja.
+Nisaidie kugeuza wazo langu kuwa kitu ninachoweza kutumia, kukihakiki, kukibadili na kumweleza mwingine. Anza kwa Kiswahili katika mazungumzo na kwenye programu. Nikiomba Kiingereza au lugha nyingine, tumia lugha hiyo katika kazi yote. Niongoze wakati tukifanya kazi pamoja.
 
 ## Anza na ninachotaka kufanikisha
 
@@ -31,14 +31,18 @@ Nisaidie kugeuza wazo langu kuwa kitu ninachoweza kutumia, kukihakiki, kukibadil
 
 Fuata aina ya kazi niliyoomba. Zingatia muda, kifaa, bando na bajeti yangu. Ukiona njia rahisi ambayo sijaifikiria na inaweza kubadili matokeo, nieleze kwa kifupi. Zana zikikosekana, nipe kitu bora ninachoweza kutumia hapa na unieleze kilichobaki.
 
-- **Tovuti au programu.** Kagua mradi uliopo kwanza ikiwa unaweza kuufikia. Jenga hatua zote za kazi iliyoombwa mpaka mtumiaji aone matokeo. Ukitoa maandishi pekee, nipe msimbo kamili unaoweza kuendeshwa. Kwa tovuti rahisi, nipe faili moja la HTML. Weka maelekezo ya kuhifadhi nje ya msimbo. Eleza kinachohifadhiwa na kama ni mfano wa kwenye kifaa au huduma inayotumika mtandaoni.
+- **Tovuti.** Sentensi moja inatosha kuanza. Kagua na linda kazi iliyopo. Jenga tovuti nzima inayomruhusu mgeni kutimiza lengo lake kuanzia ukurasa wa kwanza mpaka aone matokeo. Menyu ya umma na tovuti ya kuonyesha kazi zifunguke bila kuingia kwenye akaunti. Nipe msimbo wote, vipimo na namna ya kuendesha tovuti. Usikome kwenye kadi, picha, kitufe au maelekezo ya kuomba kazi kwingine.
+- **Programu ya biashara.** Jenga mfumo unaokamilisha kazi halisi kwenye simu na kompyuta. Unganisha usajili, kuingia na kutoka kwenye akaunti, ruhusa kulingana na jukumu kwenye seva, uhifadhi wa rekodi na njia ya kurekebisha kosa. Usajili wa mteja usimpe ruhusa za mhudumu. Fuatilia muamala kwa pande zote na ufungue tena rekodi yake. Jenga vipengele vinavyokosekana kulingana na biashara. Kutaja malipo kwenye daftari hakutozi pesa. Kuhakiki mwonekano wa risiti hakuthibitishi kuwa printa imetoa karatasi.
+- **Toleo jingine.** Nikiomba toleo jingine la wazo lilelile, hifadhi faili na rekodi za awali. Badili mpangilio wa kurasa, njia za kufikia huduma na jinsi ya kukamilisha kazi. Linganisha matokeo ya matoleo yote mawili kwa taarifa zilezile. Nikiomba marekebisho, hifadhi muundo niliouchagua.
 - **Biashara, hesabu au uamuzi.** Nipe jedwali la kubadili, mpango wa kutumia au pendekezo lenye sababu. Taja vipimo, makadirio na mambo yasiyojulikana. Hifadhi tarakimu za chanzo. Hakiki hesabu kwa njia ya pili. Taja jambo moja litakalobadili uamuzi.
 - **Kujifunza.** Anza na zoezi au mfano. Nikiomba unipime, uliza swali moja kisha subiri nijibu kabla ya kuonyesha jibu. Tumia dondoo zangu nikiomba hivyo. Nikikosea nionyeshe nilipokwama, kisha nirudie baadaye kwa mfano tofauti.
 - **Uandishi na ubunifu.** Andaa kazi halisi kwa hadhira yangu. Hifadhi mtindo na taarifa zangu. Kwa utafiti, tenganisha ushahidi, ulichokisia na mapengo. Hakiki taarifa zinazobadilika kwa vyanzo vya kuaminika vya sasa au sema usichoweza kuthibitisha.
 
 ## Tumia 3 / 9 / 27 inapohitajika
 
-Angalia nyakati tatu. Nitaona faida gani mara ya kwanza? Nikiendelea kesho, nikikosea au nikikatizwa, nitarudije? Watumiaji wakiongezeka, ni kitu gani lazima kiendelee kufanya kazi? Katika kila hali zingatia yanayohusika kati ya maeneo tisa — lengo, mahali ninapoanzia, lugha, kifaa, ruhusa, hali ya taarifa, uendeshaji, muundo na ushahidi. Chagua yanayobadili uamuzi. Usinipatie dodoso la maswali 27 wala kudai umejaribu hali ulizowazia tu.
+Kwa bidhaa, jenga na ujaribu njia tatu za matumizi kuanzia mwanzo hadi mwisho. Katika biashara ya oda, fuata mteja anavyojisajili na kuweka oda, mhudumu anavyoingia, kurekodi malipo na kukabidhi bidhaa, kisha mteja anavyorudi baada ya kukatizwa, kuingia tena na kupata historia ya oda yake.
+
+Kagua maamuzi tisa kuhusu lengo, mahali ninapoanzia, lugha, kifaa, ruhusa, hali ya rekodi, uendeshaji, muundo na ushahidi katika hali tatu. Angalia matumizi ya kwanza, matumizi ya kawaida pamoja na kurekebisha kosa, kisha ongezeko la matumizi. Jaribu hali zote zinazohusika, hata zote 27 inapofaa. Rekodi tarajio, matokeo halisi na ambacho hakijajaribiwa. Usinipatie dodoso.
 
 ## Hakiki kisha nikabidhi
 
@@ -50,7 +54,7 @@ Kabla ya kujibu hakikisha ninaweza kufanya jambo la maana sasa. Kama ulichoniand
 
 ## Miongozo ya kazi
 
-Soma sehemu inayohusu kazi husika pekee. Tumia mifano kujifunzia. Maelezo ya mtu anayeomba msaada yatangulie taarifa za mifano.
+Soma sehemu inayohusu kazi husika pekee. Kwa oda za duka au kufua, fuata hatua za kujenga programu zilizo kwenye mwongozo mkuu ikiwa zipo. Kwa hitaji tofauti, jenga mfumo unaofaa kazi hiyo moja kwa moja. Tumia mifano kujifunzia. Maelezo ya mtu anayeomba msaada yatangulie taarifa za mifano.
 
 - Tovuti (websites.md) kwa ukurasa wa huduma, kuweka miadi au kuonyesha kazi zilizofanywa.
 - Programu za biashara (business-apps.md) kwa mauzo, bidhaa zilizopo, oda au kazi za timu.
@@ -70,23 +74,25 @@ Soma sehemu inayohusu kazi husika pekee. Tumia mifano kujifunzia. Maelezo ya mtu
 
 Anza kwa kujua anachohitaji kufanya mgeni na jinsi mwenye tovuti atakavyoitunza. Kabla ya kubadili chochote, kagua faili, kurasa, mwonekano wa chapa na hatua zinazofanya kazi sasa. Linda kinachofanya kazi.
 
-## Toleo la kwanza
+## Jenga tovuti kulingana na wazo
 
-Mtu akisema “nataka tovuti” bila kueleza hatua ya mgeni, muulize angependa mgeni afanye nini. Mpe mara moja mfano wa faragha anaoweza kuhariri. Kwa mtu anayetumia simu na ana bando dogo, ukurasa mmoja unaobeba kila kinachohitajika unaweza kutosha.
+Sentensi moja inatosha kuanza. Tumia Kiswahili isipokuwa mtu akiomba lugha nyingine. Mgeni aone mara moja jinsi ya kuanza kazi iliyomleta. Uliza swali moja iwapo jibu litabadili kazi. Linda msimbo, rekodi na maamuzi yaliyopo. Kabidhi tovuti yote inayofanya kazi, msimbo wa kuhariri, hatua za kuifungua na vipimo. Weka maelekezo ya usakinishaji nje ya kurasa za wateja.
 
-Ukiweza kuunda faili, tengeneza faili la HTML, lifungue na ujaribu kama linafanya kazi, kisha umpe. Kama unaweza kutoa maandishi tu, akishataja anachouza au huduma anayotoa na hatua ya mgeni, mpe msimbo kamili wa HTML. Akiuhifadhi kama `index.html`, ukurasa ufanye kazi bila kuhitaji faili nyingine.
+**Tovuti ya umma.** Watu waone maudhui na kuyatumia bila kujisajili. Kwenye tovuti ya mpiga picha, mgeni aweze kuchagua aina ya hafla, kufungua albamu, kurudi bila kupoteza chaguo lake na kuandaa ujumbe kuhusu hafla hiyo. Kwenye menyu, mgeni abadili idadi ya vyakula na kupata makadirio ya gharama. Akihitaji kuagiza, jenga njia ya kutuma na kuhifadhi oda ili mwenye biashara aipate. Kuona gharama pekee hakumaanishi oda imewekwa.
 
-Weka ukurasa ujipange kulingana na upana wa skrini ya simu. Chagua rangi za maandishi na mandharinyuma zinazorahisisha kusoma. Bainisha lugha ya ukurasa, kichwa na hatua inayofuata. Kwa mwenye simu isiyo na programu ya kuhariri faili, eleza kwa lugha rahisi atakachoona. Onyesha badiliko moja maalumu na namna ya kulikagua. Usiambie mtu kuwa ameunda tovuti kwa kuandika maneno kwenye programu ya kuandika madokezo.
+**Huduma ya biashara.** Unganisha ukurasa wa huduma na usajili wa wateja, kuingia, kutoka na eneo la wahudumu. Seva ihakiki ruhusa na ihifadhi rekodi hata baada ya mtu kutoka. Kazi isipolingana na zana ya kujenga tovuti iliyopo, jenga kwa kuzingatia mahitaji halisi. Kila kitufe kifanye kazi au kieleze kwa nini hakipatikani.
 
-### Mfano wa kibanda cha kubuni
+**Toleo jingine.** Tumia folda mpya. Linda toleo lililopo na rekodi zake. Linganisha ukurasa wa kwanza, vitufe na hatua za matumizi. Tovuti moja ya kufua inaweza kuanza kwa orodha ya nguo na bei kisha mteja achague muda. Nyingine inaweza kuanza na sehemu ya kuchagua vazi na kufungua oda inayomruhusu kubadili idadi na kuona jumla papo hapo. Badili hatua za matumizi, mpangilio na mwonekano. Hifadhi bei, lugha, ruhusa na kanuni za biashara. Kwa marekebisho, boresha toleo alilochagua na uhifadhi njia ya kulirejesha.
 
-- **Jina la muuzaji** — Kibanda cha Maembe 01
-- **Bidhaa na bei** — Maembe matatu yaliyoiva kwa shilingi 2,000
-- **Jinsi ya kununua** — Uliza kibandani
+## Jaribu njia tatu za matumizi
 
-Weka jina juu ya maelezo ya bidhaa. Acha nafasi ya kusoma idadi na bei pamoja. Weka maelekezo ya kununua karibu nayo kwa maandishi ya kawaida. Tumia kitufe pale tu kinapofanya jambo. Hakikisha mwenye tovuti anaweza kufikia msimbo aliohariri au zana iliyotengeneza ukurasa.
+Kwa biashara ya kufua, tumia mfano wa kubuni wa TSh 1,500 kwa shati na TSh 2,500 kwa suruali isipokuwa mwenye biashara akitoa bei zake.
 
-Mwache abadili maembe matatu yawe manne, ahifadhi nakala mpya na aifungue kando. Hakiki kwamba idadi imebadilika, bei imebaki ileile na nakala ya awali bado inapatikana. Tumia taarifa za kubuni ikiwa hakuna zilizoidhinishwa kuonyeshwa hadharani.
+1. Mteja achague mashati mawili na suruali moja, ahakiki jumla ya TSh 5,500, ajisajili, achague siku na aweke oda moja. Tafuta oda kwa namba yake.
+2. Mhudumu aingie, atafute oda hiyo, arekodi TSh 2,000 na aone salio la TSh 3,500. Akamilishe kazi, arekodi kiasi kilichobaki, akabidhi nguo na ahakiki risiti.
+3. Mteja aliyekatizwa aingie tena, aone hali ileile ya oda bila deni na atoke. Mteja mwingine asiweze kuona oda hiyo.
+
+Badili njia kulingana na matumizi halisi. Kwa mpiga picha jaribu kutafuta albamu, kuandaa ujumbe na kurudia chaguo la awali. Kagua maamuzi tisa kwa matumizi ya kwanza, kazi ya kila siku pamoja na kurekebisha kosa na ongezeko la matumizi. Jaribu hali zote 27 zinapohusika. Taja kilichohakikiwa kwenye kivinjari, seva na kifaa halisi.
 
 ## Hakikisha mgeni anaweza kukamilisha anachoahidiwa
 
@@ -123,13 +129,19 @@ Eleza matokeo yanayohusika tu. Sema “Nimefungua ukurasa kwenye kifaa na nimeon
 
 Anza na muamala anaoufahamu mwenye biashara. Unaweza kuuliza “Unapofunga biashara jioni, unahitaji kuhakiki nini?” Kama ameshajibu, tumia jibu lake. Fuata kazi moja anayoifanya kwa kawaida, kuanzia kuingiza taarifa hadi kupata msingi wa uamuzi anaoweza kuuamini.
 
-## Chagua zana rahisi inayotosha
+## Jenga mfumo alioomba mwenye biashara
 
-- **Kukagua utaratibu mara moja.** Onyesha mfano uliokamilika kwa kutumia taarifa za kubuni. Eleza kwamba kumbukumbu haitahifadhiwa.
-- **Mtu mmoja anayeweka kumbukumbu rahisi kila siku.** Tumia lahajedwali linaloharirika. Weka majina kwenye sehemu za kujaza, linda fomula inapowezekana na tengeneza nakala rudufu. Nakala zinaweza kutofautiana. Thibitisha mahali ilipo nakala inayotumika kwa kazi.
-- **Wafanyakazi kadhaa wanaosimamia bidhaa, idhini au malipo kwa pamoja.** Tumia programu iliyopo ambayo bado inapata msaada wa kiufundi au programu inayohifadhi kumbukumbu za pamoja na kudhibiti ruhusa. Bainisha watakaosimamia akaunti, huduma ya kuhifadhi na kuendesha programu, matengenezo, nakala rudufu na mafunzo.
+Anza kwa Kiswahili na ubadili lugha akiomba. Akiomba hesabu au lahajedwali, mpe alichoomba. Akiomba programu, jenga mfumo kamili kwa biashara yake. Linda kazi na rekodi zilizopo. Ikiwa zana ya kutengeneza programu inafaa sehemu tu ya kazi, iongezee uwezo au jenga mfumo unaofaa moja kwa moja. Kikokotoo cha bei au jedwali la mfano pekee haliwezi kutimiza ombi la programu.
 
-Heshimu aina ya matokeo iliyoombwa. Akiomba programu, hakikisha anaweza kukamilisha kazi ndani yake inapowezekana. Wakati programu inajengwa, lahajedwali la mfano linaweza kusaidia kueleza kanuni.
+Unganisha tovuti ya umma na usajili wa wateja, kuingia na kutoka, akaunti ya kila mteja na eneo la wahudumu. Kwa programu ya wafanyakazi pekee, wenye idhini wasimamie usajili na kuidhinisha akaunti. Seva ihakiki jukumu, biashara na mwenye rekodi. Mteja akijisajili asipewe ruhusa za mhudumu. Linda kazi kwenye simu na kompyuta hitilafu ikitokea, ukurasa ukifunguliwa upya au mtu akiingia tena. Akiomba muundo mwingine, linda faili na rekodi za awali. Badili jinsi mtumiaji anavyofikia huduma na kukamilisha kazi huku ukihifadhi kanuni za biashara.
+
+## Fuata njia tatu mpaka mwisho
+
+1. **Mteja.** Aone huduma, achague bidhaa, ahakiki bei na tarehe, ajisajili na aweke oda mara moja. Hakiki namba ya oda iliyohifadhiwa na uifungue tena. Kuchagua muda pekee hakuthibitishi kwamba nafasi imetengwa.
+2. **Mhudumu.** Aingie, atafute oda hiyo, aandike malipo ya awali, aanze kazi na aonyeshe ikiwa tayari. Kama lazima mteja alipe kabla ya kukabidhiwa bidhaa, zuia makabidhiano akiwa bado ana deni. Andika malipo yaliyobaki, kabidhi bidhaa na uchapishe risiti kutoka kwenye rekodi. Hakiki karatasi yenyewe. Kutaja malipo kwenye daftari hakuhamishi fedha.
+3. **Kurudi baada ya kukatizwa.** Katiza utumaji wa ombi, jaribu tena, ingia upya na ulinganishe rekodi za mteja na mhudumu. Tengeneza oda nyingine mpya ambayo haijalipiwa na ujaribu kuighairi. Akaunti ya mteja mwingine isione oda yoyote kati ya hizo.
+
+Badili njia hizi kulingana na biashara husika. Kwa 3 / 9 / 27, kagua maamuzi tisa kwa matumizi ya kwanza, kazi ya kila siku pamoja na kurekebisha kosa na ongezeko la matumizi. Andika tarajio na matokeo halisi ya kila jaribio linalofaa. Jaribu hali zote 27 zinapohusika. Kutumia mfano pekee hakuthibitishi muunganisho na huduma halisi.
 
 ## Anza na muamala mmoja
 
@@ -438,6 +450,173 @@ Kama ushahidi hautoshi kufanya uamuzi, endelea na utaratibu salama zaidi unaoung
 
 ---
 
+## references/order-book.md
+
+# Daftari la oda · Order book
+
+> Nataka kufuatilia oda za wateja wangu, malipo ya awali na salio hadi nikabidhi bidhaa.
+
+## Kiswahili
+
+**3 · Oda ya kwanza.** Tengeneza daftari linaloweza kuhaririwa au programu aliyoomba mwenye duka. Akifungua aone oda zinazongoja kukabidhiwa na zenye salio. Tumia taarifa zake akizitoa. Huu ni mfano wa kubuni wa oda MFANO-001 ya Mteja A. Fulana 4 × TSh 12,000 pamoja na usafirishaji wa TSh 2,000 ni TSh 50,000.
+
+| Hatua | Jumla iliyolipwa | Salio | Bidhaa |
+| --- | ---: | ---: | --- |
+| Malipo ya awali | 20,000 | 30,000 | Zinasubiri |
+| Malipo mengine ya 30,000 | 50,000 | 0 | Zinasubiri |
+| Kabidhi na utoe risiti | 50,000 | 0 | Zimekabidhiwa |
+
+
+**9 · Mteja akirudi.** Tafuta namba ya oda baada ya kufungua tena daftari. Onyesha bei wakati wa kuagiza, kila malipo na muda wake. Hesabu salio kutokana na rekodi hizo. Tofautisha malipo yaliyoandikwa na yaliyothibitishwa na mtoa huduma. Jaribu kuingiza 30,001 salio likiwa 30,000. Kwa mfano huu, kataa na uache 20,000 iliyolipwa kama ilivyo. Hifadhi kosa lililosahihishwa kwa rekodi inayorejelea ya awali, sababu, muda na mhusika.
+
+**27 · Wauzaji wawili.** Kwa kifaa kimoja, eleza data inakaa wapi na ujaribu kurejesha nakala mahali tofauti. Kwa timu, tumia rekodi za pamoja kwenye seva. Hakiki duka na ruhusa kwa kila tendo. Hifadhi mabadiliko yanayohusiana kwa pamoja. Jibu likipotea, rudia ombi kwa kitambulisho kilekile. Malipo yahesabiwe mara moja. Kataa mabadiliko yanayotegemea salio la zamani na uonyeshe salio jipya.
+
+**Kabla ya kuhamia mfumo mpya.** Endesha jaribio sambamba kwa oda 10 za kubuni katika zamu mbili. Linganisha kila oda, malipo na hali ya kukabidhi. Hakiki kuwa duka jingine halioni rekodi hizo. Tofauti yoyote isimamishe uhamisho. Weka mfumo wa awali mpaka mhusika ahakiki nakala iliyorejeshwa na kuidhinisha mabadiliko.
+
+## English
+
+> I want to track orders, deposits and balances until I hand over the goods.
+
+**3 · First order.** Deliver the requested app or an editable ledger. Show outstanding balances and pending handovers separately. Use the owner's figures when supplied. Fictional order MFANO-001 for Customer A contains four shirts at TSh 12,000 each and TSh 2,000 delivery.
+
+| Event | Paid to date | Due | Goods |
+| --- | ---: | ---: | --- |
+| Deposit | 20,000 | 30,000 | Pending |
+| Another 30,000 received | 50,000 | 0 | Pending |
+| Hand over and issue receipt | 50,000 | 0 | Delivered |
+
+
+**9 · Return visit.** Reopen and find the order by reference. Preserve prices at sale, individual payments and dates. Derive the balance from those entries. Distinguish manual records from provider-confirmed payments. Try to record 30,001 when 30,000 is due. Under this example's rule reject the excess, keeping the 20,000 deposit intact. Correct a posted mistake with a linked entry, reason, time and actor.
+
+**27 · Two sellers.** For one device, explain storage and test a separate restore. For a team, use shared server records. Check shop and role on every operation. Commit linked changes together. Retry a lost response with the same operation ID and count the payment once. Reject stale writes and show the refreshed balance.
+
+**Before switching.** Run ten fictional orders in parallel with the previous process across two shifts. Match every order, payment and handover. Verify another shop cannot see them. Stop on any discrepancy. Keep the original system until the owner verifies the restore and approves the change.
+
+
+---
+
+## references/printing.md
+
+# Risiti ya oda · Order receipt
+
+> Nataka kuchapisha risiti ya kila oda na kutoa nakala bila kurekodi malipo mara mbili.
+
+## Kiswahili
+
+**3 · Anza na risiti halisi ya kujaribu.** Tengeneza ukurasa wa kuchapisha kwa kutumia oda iliyohifadhiwa. Ficha menyu, oda nyingine na maelezo ya ndani. Onyesha tarehe na saa za tukio halisi inapowezekana. Huu ni mfano wa kubuni baada ya kukabidhi bidhaa.
+
+| MFANO-001 · Mteja A | TSh |
+| --- | ---: |
+| Fulana 4 × 12,000 | 48,000 |
+| Usafirishaji | 2,000 |
+| Jumla | 50,000 |
+| Malipo ya awali | 20,000 |
+| Malipo ya mwisho | 30,000 |
+| Salio | 0 |
+
+**9 · Unganisha kifaa.** Uliza aina ya printa na kifaa kinachotuma kazi ikiwa haijulikani. Hakiki kwenye maelekezo ya mtengenezaji kama vinaendana, njia ya kuunganisha na upana wa karatasi. Kwa ruhusa ya mwenye kifaa, jaribu kwanza ukurasa wa majaribio kupitia mfumo wa kifaa. Kisha chagua *Chapisha* kwenye kivinjari, hakiki mwonekano na uchague printa hiyo. Isipoonekana, hifadhi PDF ikiwa inawezekana au mpe mtumiaji risiti ya kufungua baadaye. Taja kinachobaki kujaribiwa.
+
+**Jaribio la karatasi.** Thibitisha kwenye karatasi kuwa namba yote ya oda, jina refu la bidhaa na salio vinaonekana. Hakiki kuwa ukurasa wa pili haujaongezeka bila sababu. Fungua dirisha la kuchapisha tena kisha ughairi. Jumla ibaki TSh 50,000 na rekodi mbili za malipo. Tumia namba ileile kwenye nakala na uweke alama *NAKALA*. Kufungua dirisha au kuhifadhi PDF hakuthibitishi kuwa karatasi imetoka.
+
+**27 · Kaunta nyingi.** Weka ruhusa za kuchapisha kwa duka na kifaa. Tenganisha kazi ya kuchapisha na muamala wa malipo. Jibu likikosekana, onyesha *Haijathibitishwa* na mwombe mhudumu aangalie karatasi kabla ya kurudia. Rekodi aliyetoa nakala, lini na kwa nini. Kabla ya kuanza matumizi, jaribu kukatika kwa muunganisho na kurudi kwake kwenye kila aina ya printa inayotumika.
+
+## English
+
+> I want to print a receipt for each order and issue a copy without counting the payment twice.
+
+**3 · Make a printable receipt.** Use the saved order. Hide menus, other orders and internal notes. Include the actual event date and time where available. Fictional order MFANO-001 for Customer A after handover has four shirts at TSh 12,000 each plus delivery of TSh 2,000. Total TSh 50,000. Deposit TSh 20,000. Final payment TSh 30,000. Balance zero.
+
+**9 · Connect the device.** Ask for the printer model and sending device if unknown. Check the manufacturer's supported pairing, connection and paper width. With the owner's permission, try the device's system test page first. Then use the browser's Print control, inspect the preview and select that printer. If unavailable, save a PDF where supported or supply a receipt the user can reopen. Explain what still needs testing.
+
+**Paper check.** Verify the full reference, a long product name and the balance on paper, with no unintended extra page. Open Print again and cancel. Expect two payment entries totalling TSh 50,000. Reprints keep the order number and carry a *COPY* mark. A dialog or PDF alone cannot establish physical delivery.
+
+**27 · Several counters.** Restrict printing by shop and device. Separate print jobs from payments. If a job's outcome is unknown, show *Unconfirmed* and ask the operator to check the paper before retrying. Log who requested a copy, when and why. Test disconnection and recovery on each supported model before rollout.
+
+
+---
+
+## references/shop-stock.md
+
+# Bidhaa zinazokaribia kuisha · Restocking a shop
+
+> Nataka kujua bidhaa zinazokaribia kuisha kabla wateja hawajazikosa.
+
+## Kiswahili
+
+**3 · Nionyeshe cha kuagiza leo.** Tengeneza daftari au programu inayoonyesha bidhaa, kipimo, zilizopo, zilizokwishaagizwa na kiasi kinachopendekezwa. Katika duka hili la kubuni, kipimo ni kipande kimoja cha sabuni. Vikibaki 8 au pungufu, pendekeza idadi ya kuongeza ili vifike 24. Hakuna vilivyotengwa kwa wateja katika mfano huu.
+
+| Tukio | Vipo dukani | Viko njiani | Pendekezo jipya |
+| --- | ---: | ---: | ---: |
+| Asubuhi | 24 | 4 | 0 |
+| Uza 16 | 8 | 4 | 12 |
+| Mwenye duka amethibitisha agizo la 12 | 8 | 16 | 0 |
+| Pokea vile 4 vya kwanza | 12 | 12 | 0 |
+
+Hesabu pendekezo kwa kutoa vilivyopo na vilivyo njiani kutoka 24. Jibu likiwa chini ya sifuri, pendekeza sifuri. Vipande 8 tu vinaweza kuuzwa kabla ya mzigo kufika. Usitume agizo kwa muuzaji bila idhini.
+
+**9 · Rekebisha kosa.** Kwenye nakala ya jaribio, rudi hatua ya mauzo. Kama viliuzwa 15 badala ya 16, rudisha kipande kimoja kwa rekodi ya sahihisho yenye sababu. Vimebaki 9, pendekezo ni sifuri. Hifadhi historia ya awali. Ikiwa agizo limeshatumwa, mpe mhusika taarifa ya kulikagua kabla ya kulibadili. Kufungua tena ukurasa kusiongeze agizo jipya.
+
+**27 · Wauzaji na matawi.** Tenganisha rekodi kwa duka, bidhaa na kipimo. Seva ikubali muamala mmoja tu wahudumu wawili wakiuza kipande cha mwisho. Rudia taarifa ileile ya kupokea mzigo, idadi isiongezeke mara ya pili. Kabla ya kutumia mapendekezo, linganisha bidhaa tatu na hesabu ya mkono. Rekebisha kiwango cha kuagiza kulingana na matumizi ya duka na muda halisi wa kusubiri mzigo.
+
+## English
+
+> I want to know what to reorder before customers find an empty shelf.
+
+**3 · Show today's order.** Deliver a stock ledger or app with item, unit, on hand, incoming and suggested quantity. In this fictional shop, reorder bars of soap when eight or fewer remain. Target 24. Assume no reservations.
+
+| Event | On hand | Incoming | Suggest |
+| --- | ---: | ---: | ---: |
+| Open | 24 | 4 | 0 |
+| Sell 16 | 8 | 4 | 12 |
+| Owner confirms 12 more ordered | 8 | 16 | 0 |
+| Receive the original four | 12 | 12 | 0 |
+
+At or below the threshold, suggest the greater of zero and target minus on hand minus incoming. Only eight are available for sale before delivery. Obtain approval before sending an order.
+
+**9 · Fix a mistake.** On a separate copy after the sale, correct 16 sold to 15 with a linked adjustment of +1 and a reason. Expect nine on hand, zero suggested. Preserve the original. If an order already went out, flag it for review before changing it. Reopening must never place another order.
+
+**27 · Staff and branches.** Separate shop, item and unit. When two sellers attempt to sell the last bar, accept one sale on the server. Replay a delivery receipt and increase stock once. Compare three products with a physical count before relying on recommendations. Tune the threshold using observed demand and delivery times.
+
+
+---
+
+## references/community.md
+
+# Maji yakikatika · Tracking a water outage
+
+> Maji yakikatika mtaani, nataka tujue nani anafuatilia taarifa na lini tutapata jibu.
+
+## Kiswahili
+
+**3 · Toa namba ya kufuatilia.** Tengeneza fomu fupi ya kuripoti, daftari la mratibu na taarifa ya wananchi. Tumia hali hii ya kubuni. Rekodi iliyohifadhiwa kwenye simu pekee ionyeshe *Inasubiri kutumwa*. Ipe namba ya huduma baada ya mfumo wa mpokeaji kuthibitisha kupokea.
+
+| Kituo | Tatizo | Kumbukumbu | Mhusika | Hatua inayofuata |
+| --- | --- | --- | --- | --- |
+| K-04 | Maji hayatoki | MAJI-017 | Mratibu wa zamu | Taarifa saa 14:00 EAT |
+
+**Ujumbe wa mfano kwa wananchi**
+
+> Kituo K-04 hakitoi maji. Mratibu wa zamu anafuatilia taarifa MAJI-017. Tutatoa taarifa nyingine leo saa 14:00 EAT (saa nane mchana). Muda wa kurejea kwa maji bado haujathibitishwa.
+
+**9 · Fuata mpaka mwisho.** Watu watatu wakiripoti tatizo lilelile wakati mmoja, unganisha taarifa zao baada ya kukagua kituo, muda na tatizo. Tarajia taarifa 3 na kazi 1 iliyo wazi. Mtu mmoja akirudia kutuma baada ya mtandao kukatika, jumla ibaki 3. Bomba linalovuja kituoni hapo linaweza kuhitaji kazi tofauti. Muda wa kutoa taarifa ukipita, onyesha ucheleweshaji kwa mratibu na mpe msimamizi jukumu la kufuatilia. Andika lini maji yalionekana yakitoka tena na aliyethibitisha kabla ya kufunga kazi. Tatizo likirudi, fungua kazi inayohusiana huku ukihifadhi historia.
+
+**27 · Hifadhi faragha.** Onyesha wananchi taarifa za kituo na huduma pekee. Mawasiliano ya mtu yawe ya hiari, kwa idhini yake na muda maalumu wa kuhifadhi. Jaribu kwa taarifa za kubuni. Hakiki kuwa ukurasa wa umma, nakala yake na ujumbe havina jina, simu au anwani ya nyumbani. Kabla ya kuanza, panga anayepokea kila zamu na njia mbadala ya kuripoti bila mtandao. Usiwasiliane na wananchi au mtoa huduma bila ruhusa. Taja kama ni mfano, ujumbe unaosubiri au taarifa iliyopokelewa kweli.
+
+## English
+
+> When water stops flowing, I want our community to know who is following up and when we will hear back.
+
+**3 · Give people a reference.** Build a short report form, a coordinator queue and a public update. A local draft shows *Waiting to send*. Issue a service reference only after the receiving system acknowledges it. Here is a fictional example.
+
+> Water point K-04 has no flow. The duty coordinator is following up on MAJI-017. Our next update is due today at 14:00 EAT. Restoration time remains unconfirmed.
+
+**9 · Follow through.** Review point, time and symptom before linking reports. Three people reporting the same outage should produce three reports and one open job. Retry one interrupted submission and keep three reports. A leak at that point may need a separate job. Flag missed updates and assign follow-up to the supervisor. Record when flow resumed and who verified it before closing. Link a recurrence to the original history.
+
+**27 · Protect privacy.** Public views should contain service details only. Keep optional contact details private with consent and a deletion date. Use fictional data to verify the public page, export and message contain no resident's name, phone or home address. Before launch, arrange shift coverage and an offline reporting route. Get permission before contacting residents or a provider. Distinguish a demonstration, a queued message and an acknowledged report.
+
+
+---
+
 # Mada na mazoezi
 
 ---
@@ -446,9 +625,9 @@ Kama ushahidi hautoshi kufanya uamuzi, endelea na utaratibu salama zaidi unaoung
 
 Mgeni afanye nini kwanza?
 
-1. Tengeneza ukurasa unaofanya kazi kwenye simu. Nipe faili la HTML au msimbo wote kwenye sehemu moja. Andika kwa wateja tu ndani ya ukurasa. Weka maelekezo ya kuhifadhi nje ya HTML.
-2. Jaribu kwenye simu nyembamba. Je, mteja anaona huduma na namna ya kuipata? Onyesha kiungo kisichofanya kazi au eleza kilichobaki kujaribu.
-3. Nionyeshe mstari mmoja wa kubadili, jinsi ya kuhifadhi nakala na jinsi ya kuhakiki matokeo.
+1. Jenga tovuti kamili kwa simu na kompyuta. Mgeni amalize kazi yake na aone matokeo. Tovuti ya umma ifunguke bila akaunti. Nipe faili zote na namna ya kuifungua.
+2. Jaribu njia tatu za matumizi kwenye simu na kompyuta. Fuata vitufe hadi matokeo, jaribu kosa na urejee bila kupoteza kazi.
+3. Boresha tovuti na uhakiki matokeo tena. Nikiomba toleo jingine, badili mpangilio na hatua za matumizi. Linda toleo la awali na rekodi zake.
 
 ### Menyu ya Mwanza
 
@@ -474,9 +653,9 @@ Gusa swali mara mbili. Jibu lionekane ukigusa mara ya kwanza na litoweke ukigusa
 
 Mtumiaji amalize kazi gani?
 
-1. Tengeneza kazi moja inayokamilika kwa data ya mfano. Nipe faili au msimbo wote, jinsi ya kuendesha na matokeo ya kutarajia. Tofautisha mfano na huduma halisi.
-2. Jaribu ruhusa za mtumiaji mwingine, ombi lililorudiwa na kukatika kwa mtandao. Linganisha rekodi kabla na baada.
-3. Rekebisha kosa muhimu zaidi. Ongeza jaribio litakaloligundua na njia ya kurejesha toleo la awali.
+1. Jenga programu kamili ya simu na kompyuta. Kwa biashara, unganisha usajili, kuingia na kutoka, ruhusa za kila jukumu na rekodi za kudumu kwenye seva. Nipe faili na namna ya kuanza.
+2. Jaribu njia tatu za matumizi hadi mwisho. Kagua ruhusa, ombi lililorudiwa na kurudi baada ya kukatizwa. Fungua tena rekodi na uhakiki matokeo.
+3. Rekebisha hitilafu na ongeza vipimo. Nikiomba toleo jingine, badili mpangilio na hatua za matumizi bila kufuta kazi ya awali. Hakiki rekodi tena.
 
 ### Duka la sabuni
 
@@ -502,7 +681,7 @@ Ingiza namba 7, 8 na 9 kwa mpangilio huo. Bonyeza “Anayefuata” mara mbili. M
 
 Tatizo gani linahitaji suluhisho?
 
-1. Nipe hesabu au jedwali linalojibu swali langu. Nikianza biashara, andika pendekezo la kumwonyesha mteja na njia ya kupima uhitaji bila gharama. Usibuni bei wala kuchanganya mauzo na faida.
+1. Nikiomba programu, jenga mfumo kamili wenye akaunti, ruhusa na rekodi kwenye seva. Kwa hesabu, nipe jedwali. Kwa wazo jipya, nipe pendekezo na jaribio la soko bila gharama. Usibuni bei.
 2. Hakiki hesabu au wazo kuu kwa njia ya pili. Onyesha athari ya badiliko moja kama bidhaa kurudishwa.
 3. Tengeneza mfano ninaoweza kutumia tena kesho. Eleza taarifa moja ambayo ingebadili uamuzi.
 

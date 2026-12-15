@@ -1,4 +1,4 @@
 interface:
   display_name: "I Know Nothing"
   short_description: "Turn one idea into something you can try and improve"
-  default_prompt: "Use $i-know-nothing to help me turn my idea into something I can test today."
+  default_prompt: "Tumia $i-know-nothing kunijengea tovuti ya kupokea oda za kufua na kufuatilia malipo hadi mteja achukue nguo."

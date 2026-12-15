@@ -2,15 +2,19 @@
 
 Start with a transaction the owner recognizes. A useful opening question is “What do you have to check at closing time?” In Kiswahili, “Unapofunga biashara jioni, unahitaji kuhakiki nini?” Use an answer already provided. Follow one real workflow from entry to a decision the owner can trust.
 
-## Choose the smallest workable tool
+## Build the requested product
 
-| Need | Starting point | Limit to disclose |
-| --- | --- | --- |
-| Check a process once | A worked example with synthetic entries | No saved record |
-| One person keeping simple daily records | An editable sheet with labeled inputs, protected formulas where practical and a backup | Copies can diverge. Confirm where the working copy lives. |
-| Several staff sharing stock, approvals or payments | Existing supported software or an app with shared persistence and appropriate access controls | Accounts, hosting, maintenance, backups and training need owners. |
+Use Kiswahili by default and switch languages on request. For a calculation or spreadsheet, deliver that result. When the owner asks for software, build the complete system for their business. Keep an existing system and its records intact. If a generator covers only part of the work, extend it or build a custom solution that fits. Never substitute a quote widget or a sample sheet for a functioning service.
 
-Honor the requested format. If an app is requested, deliver a working path in the app when feasible. A sample sheet can explain the rules while the app is built.
+Connect the public site to customer registration, sign-in and sign-out, a private account and a staff workspace. For internal tools, give registration and approval to the authorized people. Enforce roles, organization and record ownership on the server. Public sign-up must never grant staff privileges. Preserve work on mobile and desktop through errors, refreshes and new sessions. On a request for another design, keep the original files and data and build a different navigation and operating flow with the same business rules.
+
+## Follow three journeys end to end
+
+1. **Customer.** View the offer, choose items, check prices and date, sign up and submit once. Confirm the saved reference and reopen it. A preferred time alone does not guarantee capacity.
+2. **Staff.** Sign in, find that reference, record a deposit, start work and mark it ready. Under a payment-before-handover policy, block collection until the balance is zero. Record the remaining amount, hand over and print from the saved record. Check paper separately. Keep payment entries distinct from actual transfers.
+3. **Return and recovery.** Interrupt a submission, retry safely, sign in again and compare both views. For a second unpaid new order, test cancellation. A different customer's account must not see either record.
+
+Adapt these journeys to the actual product. Under 3 / 9 / 27, test nine decisions across first success, ordinary use with recovery and growth. For each applicable check, record expected and observed outcomes. Include all 27 if relevant. Never treat a sample run as proof of a live integration.
 
 ## Work from one sale
 

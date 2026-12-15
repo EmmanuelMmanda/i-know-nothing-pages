@@ -2,23 +2,25 @@
 
 Start with the visitor's action and the owner's ability to maintain it. Inspect any existing files, pages, brand choices and working flows before changing them. Preserve what already works.
 
-## A first result
+## Build the site the idea calls for
 
-For “I want a website,” ask what a visitor should be able to do if the answer is unclear. Offer a private, editable example immediately. When a phone and limited data are the main constraints, a portable page with local assets can be enough.
+A short idea is enough. Default to Kiswahili unless the person requests another language. Use the visitor's real task as the first action. Ask one question only when the answer changes what must be built. Preserve existing code, records and design decisions. Deliver the complete interactive site, editable source, launch steps and tests. Keep setup text outside the customer interface.
 
-If tools can create files, supply the working HTML file and test it. For a text-only assistant, once the user has given the offer and visitor action, supply a full standalone HTML document that works when saved as `index.html`. Include a mobile viewport, readable contrast, language, title and next step. Give a plain-language preview for phones with no file editor, plus one exact edit and check. Avoid saying that typing in a notes app created a website.
+**For a public site**, let people browse and act without registering. A photographer's portfolio might let visitors filter work by event, open a project, return to the same selection and prepare an enquiry about it. Give a menu a real interaction, such as adjusting quantities and checking an estimate. If the owner wants to receive orders, implement storage and retrieval by the owner. A price estimate alone never creates an order.
 
-**Example for a fictional stall**
+**For a business service**, integrate the public offer with actual customer registration, sign-in, sign-out and a separate staff workspace. Enforce permissions on the server and keep submitted records across sessions. If the task falls outside the available generator, build the appropriate experience directly. Every visible action must work or tell the person why it is unavailable.
 
-| Purpose | English | Kiswahili |
-| --- | --- | --- |
-| Identify the seller | Mango Stall 01 | Kibanda cha Maembe 01 |
-| State one offer | Three ripe mangoes for TSh 2,000 | Maembe matatu yaliyoiva kwa shilingi 2,000 |
-| Tell the visitor how to buy | Ask at the stall | Uliza kibandani |
+**For another build**, create a separate project. Preserve the earlier project and data. Compare the first screen, controls and journey with the prior version. A laundry site might let a visitor choose from a priced catalogue before scheduling. Another can lead with a garment selector and reveal a running order with direct quantity controls. Change how people complete the task, as well as the composition and type. Use the same prices, language, permissions and business rules. For a correction, improve the chosen version in place with a way to restore it.
 
-Set the name above the offer. Give the quantity and price enough space to read together. Put the buying instruction beside them as plain text. A button belongs here only if it performs an action. Keep the edited source or generator accessible.
+## Three journeys to verify
 
-Let the owner change three mangoes to four, save a new copy and reopen it separately. Verify that the quantity changed, the price stayed the same and the earlier copy is recoverable. Practise with examples if no public information is approved.
+For a laundry service, use fictional prices of TSh 1,500 per shirt and TSh 2,500 per pair of trousers unless the owner provides their own.
+
+1. A visitor chooses two shirts and a pair of trousers, checks TSh 5,500, registers, selects a day and submits once. Find the saved order by its reference.
+2. A staff member signs in, finds the same order, records TSh 2,000 and sees TSh 3,500 outstanding. Finish the work, record the remainder, hand over and inspect the receipt.
+3. A returning customer signs in after an interruption, sees the same status and zero balance and signs out. An unrelated customer must not see this order.
+
+Adapt the three journeys to the actual audience. For a portfolio, test discovery, sharing an enquiry draft and returning to a previous selection. Check nine decisions across first use, routine use with recovery and growth. Run all 27 combinations when relevant. Distinguish browser checks, server checks and physical outcomes.
 
 ## Match the implementation to the promise
 

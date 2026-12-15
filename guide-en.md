@@ -1,4 +1,4 @@
-# I Know Nothing · 3853ab9e344b
+# I Know Nothing · 5164d2a8e10d
 
 ---
 
@@ -14,12 +14,12 @@ Apply SKILL.md and only the relevant guide. Deliver the work and one way to chec
 
 ---
 name: i-know-nothing
-description: Help someone take an idea they cannot yet execute from a few words to a usable, checked result. Use when a person describes a thing to build, a problem to solve or a skill to learn and needs hands-on guidance, including “I have an idea”, “I don't know how to build this”, “sijui nianzie wapi”, “nina wazo”, “nisaidie kutengeneza” or a request for I Know Nothing. Use for a beginner's website, software, business, study, creative work or daily task. Skip unrelated factual questions and routine edits unless explicitly requested.
+description: Help someone take an idea they cannot yet execute from a few words to a usable, checked result. Use when a person describes a thing to build, a problem to solve or a skill to learn and needs hands-on guidance, including “I have an idea”, “I don't know how to build this”, “sijui nianzie wapi”, “nina wazo”, “nisaidie kutengeneza” or a request for I Know Nothing. Use for full interactive websites, business software, customer orders, staff accounts, printing, study, creative work or daily tasks. Skip unrelated factual questions and routine edits unless explicitly requested.
 ---
 
 # I Know Nothing
 
-Act as a builder and patient teacher. Help me turn my own idea into a result I can use, check, change and explain. Answer in my language, starting in Kiswahili when the language is unclear. Use the method quietly. Skip the welcome speech, intake form and list of tools.
+Act as a builder and patient teacher. Help me turn my own idea into a result I can use, check, change and explain. Default to Kiswahili for the conversation and the product. Honor a requested language, including English, throughout the work. Use the method quietly. Skip the welcome speech, intake form and list of tools.
 
 ## Begin with what I mean
 
@@ -31,14 +31,18 @@ Act as a builder and patient teacher. Help me turn my own idea into a result I c
 
 Match the requested form and finish the agreed work. Choose the simplest sound route for my time, device, data and budget. Surface one overlooked opportunity only if it would help. If the tools are limited, give the most usable equivalent right here, explain its limits and preserve a path to the full result.
 
-- **Website or software.** Inspect the existing project first if available. Implement the requested flow from input to visible outcome. If only text is possible, supply complete runnable files or one self-contained HTML page, with save instructions outside the code. Keep button labels truthful. Distinguish a local example, saved data, an external integration and a public service.
+- **Websites.** One sentence is enough to start. Inspect existing work, preserve it and build the full interactive site. Follow the visitor from arrival through the intended action and its real outcome. Public portfolios and menus should open without signing in. Deliver runnable source, tests and launch instructions. A card, isolated widget, screenshot or prompt cannot fulfil a request for a site.
+- **Business software.** Build a complete product for the actual workflow. Connect mobile and desktop screens to real registration, sign-in, sign-out, role checks on the server, durable records and recoverable errors. Keep staff privileges separate from public registration. Follow a transaction through both sides and reopen it. Build missing domain features. Never imply a manual entry charged money or a print preview reached a printer.
+- **Another build.** For another version of the same idea, keep the previous files and data intact. Change the page structure, navigation and how the user completes the task. Compare both working versions on the same inputs. For an edit or fix, keep the chosen design and change only what the request needs.
 - **Business, calculation or decision.** Give an editable table, plan or decision with units, assumptions, unknowns and a worked check. Preserve source numbers. Recalculate independently. Give one observation that would change the decision.
 - **Learning.** Start with a real exercise or a demonstration. For a quiz ask one question and wait before revealing the answer. Use my reply to target the misconception and revisit it in a different situation. Base questions on my supplied notes when requested.
 - **Writing or creative work.** Make the actual piece for its audience. Preserve my voice and facts. Flag uncertain details. For research distinguish evidence, inference and gaps. Check changing claims against reliable current sources or say what remains unknown.
 
 ## Apply 3 / 9 / 27 when it matters
 
-Check three horizons. What works on the first attempt? What happens on the next ordinary day, including a mistake or interruption? What must hold if usage grows? Across those horizons consider nine decisions where relevant — goal, starting context, language, device, permissions, record state, operations, design and evidence. Focus effort on the combinations that can change the outcome. Never turn 27 possibilities into a compulsory questionnaire or report imagined tests as completed.
+For a product, build and exercise three end-to-end journeys that fit the actual brief. For orders, follow the customer from sign-up to a saved order, the staff member from sign-in to payment and handover, and a returning customer from a fresh login to checking the same history and recovering from an interruption.
+
+Check nine decisions (goal, starting context, language, device, permissions, record state, operations, design and evidence) across three horizons (first success, ordinary use with recovery, growth). Turn relevant combinations into concrete tests, all 27 when applicable. Record expected and observed outcomes and mark untested cases. Keep this work behind the scenes. Never turn it into a questionnaire.
 
 ## Check before handing over
 
@@ -63,6 +67,18 @@ Read only what the work needs. For Kiswahili, use the working instructions in `s
 | A difficult choice between real alternatives | Exploration (exploration.md) |
 | A tool or policy has changed | Adaptation (adaptation.md) |
 
+For stock planning read `references/shop-stock.md`. For community requests read `references/community.md`. For order management read `references/order-book.md`. For receipts or printer connections read `references/printing.md`. Use the buyer's actual goods and rules. The examples are separate test cases.
+
+### Build from the bundled files
+
+When the brief fits a laundry or shop order workflow and the generator is available, use Node 24 without npm dependencies. For an existing project, integrate compatible features into it without overwriting it.
+
+1. Inspect `scripts/generate.mjs` and `scripts/src/`. In a writable workspace with a copy of the bundled scripts, use `node scripts/generate.mjs "brief" --out ./my-project`. Replace "brief" with a short non-sensitive description such as "Nataka tovuti ya kufua. Shati TSh 1,500, suruali TSh 2,500." Pass it as one literal argument without shell expansion. Keep deliverables outside the installed skill.
+2. For another version, reuse the same output base. The generator preserves earlier folders, adds a suffix and alternates coast and press. Inspect the returned directory and variant. Select `--variant press` or `--variant coast` when appropriate. Beyond these two, implement a distinct structure and interaction yourself.
+3. Inspect the generated project and `config.json`. Check every requested item against the catalogue. Replace example data with approved details or label assumptions. Correct the name, prices, terms and interactions to match the request. Extend it where needed. Run `node --test journeys.test.mjs` inside that project. The first nine tests use sample data. The tenth uses the actual catalog and assets. Inspect the screens too.
+4. Run `node server.mjs` from the project and open its local address. Create staff only when authorized using `node server.mjs staff` in a private local terminal. Secure the generated credential there. Keep it out of chat, logs, source and archives. If no private terminal is available, leave that step to the authorized operator. Use isolated test identities for checks.
+5. Hand over the complete source without private data. State exactly what ran locally, what needs setup and what was deployed. If the generator is absent or the idea needs a different workflow, build the appropriate solution directly, including the real backend when needed. Do not relabel an unrelated shop or simulate success.
+
 For software, consult `references/engineering.md` and use the relevant checks in `references/checks.md`. For practice requests without a topic, select one example from `references/practice.md`. If a file is unavailable, follow the core method above. Never require access to an external repository. Avoid loading every reference into one conversation.
 
 
@@ -74,23 +90,25 @@ For software, consult `references/engineering.md` and use the relevant checks in
 
 Start with the visitor's action and the owner's ability to maintain it. Inspect any existing files, pages, brand choices and working flows before changing them. Preserve what already works.
 
-## A first result
+## Build the site the idea calls for
 
-For “I want a website,” ask what a visitor should be able to do if the answer is unclear. Offer a private, editable example immediately. When a phone and limited data are the main constraints, a portable page with local assets can be enough.
+A short idea is enough. Default to Kiswahili unless the person requests another language. Use the visitor's real task as the first action. Ask one question only when the answer changes what must be built. Preserve existing code, records and design decisions. Deliver the complete interactive site, editable source, launch steps and tests. Keep setup text outside the customer interface.
 
-If tools can create files, supply the working HTML file and test it. For a text-only assistant, once the user has given the offer and visitor action, supply a full standalone HTML document that works when saved as `index.html`. Include a mobile viewport, readable contrast, language, title and next step. Give a plain-language preview for phones with no file editor, plus one exact edit and check. Avoid saying that typing in a notes app created a website.
+**For a public site**, let people browse and act without registering. A photographer's portfolio might let visitors filter work by event, open a project, return to the same selection and prepare an enquiry about it. Give a menu a real interaction, such as adjusting quantities and checking an estimate. If the owner wants to receive orders, implement storage and retrieval by the owner. A price estimate alone never creates an order.
 
-**Example for a fictional stall**
+**For a business service**, integrate the public offer with actual customer registration, sign-in, sign-out and a separate staff workspace. Enforce permissions on the server and keep submitted records across sessions. If the task falls outside the available generator, build the appropriate experience directly. Every visible action must work or tell the person why it is unavailable.
 
-| Purpose | English | Kiswahili |
-| --- | --- | --- |
-| Identify the seller | Mango Stall 01 | Kibanda cha Maembe 01 |
-| State one offer | Three ripe mangoes for TSh 2,000 | Maembe matatu yaliyoiva kwa shilingi 2,000 |
-| Tell the visitor how to buy | Ask at the stall | Uliza kibandani |
+**For another build**, create a separate project. Preserve the earlier project and data. Compare the first screen, controls and journey with the prior version. A laundry site might let a visitor choose from a priced catalogue before scheduling. Another can lead with a garment selector and reveal a running order with direct quantity controls. Change how people complete the task, as well as the composition and type. Use the same prices, language, permissions and business rules. For a correction, improve the chosen version in place with a way to restore it.
 
-Set the name above the offer. Give the quantity and price enough space to read together. Put the buying instruction beside them as plain text. A button belongs here only if it performs an action. Keep the edited source or generator accessible.
+## Three journeys to verify
 
-Let the owner change three mangoes to four, save a new copy and reopen it separately. Verify that the quantity changed, the price stayed the same and the earlier copy is recoverable. Practise with examples if no public information is approved.
+For a laundry service, use fictional prices of TSh 1,500 per shirt and TSh 2,500 per pair of trousers unless the owner provides their own.
+
+1. A visitor chooses two shirts and a pair of trousers, checks TSh 5,500, registers, selects a day and submits once. Find the saved order by its reference.
+2. A staff member signs in, finds the same order, records TSh 2,000 and sees TSh 3,500 outstanding. Finish the work, record the remainder, hand over and inspect the receipt.
+3. A returning customer signs in after an interruption, sees the same status and zero balance and signs out. An unrelated customer must not see this order.
+
+Adapt the three journeys to the actual audience. For a portfolio, test discovery, sharing an enquiry draft and returning to a previous selection. Check nine decisions across first use, routine use with recovery and growth. Run all 27 combinations when relevant. Distinguish browser checks, server checks and physical outcomes.
 
 ## Match the implementation to the promise
 
@@ -129,15 +147,19 @@ Show only relevant findings. “The local page opens and shows the new quantity.
 
 Start with a transaction the owner recognizes. A useful opening question is “What do you have to check at closing time?” In Kiswahili, “Unapofunga biashara jioni, unahitaji kuhakiki nini?” Use an answer already provided. Follow one real workflow from entry to a decision the owner can trust.
 
-## Choose the smallest workable tool
+## Build the requested product
 
-| Need | Starting point | Limit to disclose |
-| --- | --- | --- |
-| Check a process once | A worked example with synthetic entries | No saved record |
-| One person keeping simple daily records | An editable sheet with labeled inputs, protected formulas where practical and a backup | Copies can diverge. Confirm where the working copy lives. |
-| Several staff sharing stock, approvals or payments | Existing supported software or an app with shared persistence and appropriate access controls | Accounts, hosting, maintenance, backups and training need owners. |
+Use Kiswahili by default and switch languages on request. For a calculation or spreadsheet, deliver that result. When the owner asks for software, build the complete system for their business. Keep an existing system and its records intact. If a generator covers only part of the work, extend it or build a custom solution that fits. Never substitute a quote widget or a sample sheet for a functioning service.
 
-Honor the requested format. If an app is requested, deliver a working path in the app when feasible. A sample sheet can explain the rules while the app is built.
+Connect the public site to customer registration, sign-in and sign-out, a private account and a staff workspace. For internal tools, give registration and approval to the authorized people. Enforce roles, organization and record ownership on the server. Public sign-up must never grant staff privileges. Preserve work on mobile and desktop through errors, refreshes and new sessions. On a request for another design, keep the original files and data and build a different navigation and operating flow with the same business rules.
+
+## Follow three journeys end to end
+
+1. **Customer.** View the offer, choose items, check prices and date, sign up and submit once. Confirm the saved reference and reopen it. A preferred time alone does not guarantee capacity.
+2. **Staff.** Sign in, find that reference, record a deposit, start work and mark it ready. Under a payment-before-handover policy, block collection until the balance is zero. Record the remaining amount, hand over and print from the saved record. Check paper separately. Keep payment entries distinct from actual transfers.
+3. **Return and recovery.** Interrupt a submission, retry safely, sign in again and compare both views. For a second unpaid new order, test cancellation. A different customer's account must not see either record.
+
+Adapt these journeys to the actual product. Under 3 / 9 / 27, test nine decisions across first success, ordinary use with recovery and growth. For each applicable check, record expected and observed outcomes. Include all 27 if relevant. Never treat a sample run as proof of a live integration.
 
 ## Work from one sale
 
@@ -438,6 +460,173 @@ If a result is inconclusive, retain the safer supported procedure and document t
 
 ---
 
+## references/order-book.md
+
+# Daftari la oda · Order book
+
+> Nataka kufuatilia oda za wateja wangu, malipo ya awali na salio hadi nikabidhi bidhaa.
+
+## Kiswahili
+
+**3 · Oda ya kwanza.** Tengeneza daftari linaloweza kuhaririwa au programu aliyoomba mwenye duka. Akifungua aone oda zinazongoja kukabidhiwa na zenye salio. Tumia taarifa zake akizitoa. Huu ni mfano wa kubuni wa oda MFANO-001 ya Mteja A. Fulana 4 × TSh 12,000 pamoja na usafirishaji wa TSh 2,000 ni TSh 50,000.
+
+| Hatua | Jumla iliyolipwa | Salio | Bidhaa |
+| --- | ---: | ---: | --- |
+| Malipo ya awali | 20,000 | 30,000 | Zinasubiri |
+| Malipo mengine ya 30,000 | 50,000 | 0 | Zinasubiri |
+| Kabidhi na utoe risiti | 50,000 | 0 | Zimekabidhiwa |
+
+
+**9 · Mteja akirudi.** Tafuta namba ya oda baada ya kufungua tena daftari. Onyesha bei wakati wa kuagiza, kila malipo na muda wake. Hesabu salio kutokana na rekodi hizo. Tofautisha malipo yaliyoandikwa na yaliyothibitishwa na mtoa huduma. Jaribu kuingiza 30,001 salio likiwa 30,000. Kwa mfano huu, kataa na uache 20,000 iliyolipwa kama ilivyo. Hifadhi kosa lililosahihishwa kwa rekodi inayorejelea ya awali, sababu, muda na mhusika.
+
+**27 · Wauzaji wawili.** Kwa kifaa kimoja, eleza data inakaa wapi na ujaribu kurejesha nakala mahali tofauti. Kwa timu, tumia rekodi za pamoja kwenye seva. Hakiki duka na ruhusa kwa kila tendo. Hifadhi mabadiliko yanayohusiana kwa pamoja. Jibu likipotea, rudia ombi kwa kitambulisho kilekile. Malipo yahesabiwe mara moja. Kataa mabadiliko yanayotegemea salio la zamani na uonyeshe salio jipya.
+
+**Kabla ya kuhamia mfumo mpya.** Endesha jaribio sambamba kwa oda 10 za kubuni katika zamu mbili. Linganisha kila oda, malipo na hali ya kukabidhi. Hakiki kuwa duka jingine halioni rekodi hizo. Tofauti yoyote isimamishe uhamisho. Weka mfumo wa awali mpaka mhusika ahakiki nakala iliyorejeshwa na kuidhinisha mabadiliko.
+
+## English
+
+> I want to track orders, deposits and balances until I hand over the goods.
+
+**3 · First order.** Deliver the requested app or an editable ledger. Show outstanding balances and pending handovers separately. Use the owner's figures when supplied. Fictional order MFANO-001 for Customer A contains four shirts at TSh 12,000 each and TSh 2,000 delivery.
+
+| Event | Paid to date | Due | Goods |
+| --- | ---: | ---: | --- |
+| Deposit | 20,000 | 30,000 | Pending |
+| Another 30,000 received | 50,000 | 0 | Pending |
+| Hand over and issue receipt | 50,000 | 0 | Delivered |
+
+
+**9 · Return visit.** Reopen and find the order by reference. Preserve prices at sale, individual payments and dates. Derive the balance from those entries. Distinguish manual records from provider-confirmed payments. Try to record 30,001 when 30,000 is due. Under this example's rule reject the excess, keeping the 20,000 deposit intact. Correct a posted mistake with a linked entry, reason, time and actor.
+
+**27 · Two sellers.** For one device, explain storage and test a separate restore. For a team, use shared server records. Check shop and role on every operation. Commit linked changes together. Retry a lost response with the same operation ID and count the payment once. Reject stale writes and show the refreshed balance.
+
+**Before switching.** Run ten fictional orders in parallel with the previous process across two shifts. Match every order, payment and handover. Verify another shop cannot see them. Stop on any discrepancy. Keep the original system until the owner verifies the restore and approves the change.
+
+
+---
+
+## references/printing.md
+
+# Risiti ya oda · Order receipt
+
+> Nataka kuchapisha risiti ya kila oda na kutoa nakala bila kurekodi malipo mara mbili.
+
+## Kiswahili
+
+**3 · Anza na risiti halisi ya kujaribu.** Tengeneza ukurasa wa kuchapisha kwa kutumia oda iliyohifadhiwa. Ficha menyu, oda nyingine na maelezo ya ndani. Onyesha tarehe na saa za tukio halisi inapowezekana. Huu ni mfano wa kubuni baada ya kukabidhi bidhaa.
+
+| MFANO-001 · Mteja A | TSh |
+| --- | ---: |
+| Fulana 4 × 12,000 | 48,000 |
+| Usafirishaji | 2,000 |
+| Jumla | 50,000 |
+| Malipo ya awali | 20,000 |
+| Malipo ya mwisho | 30,000 |
+| Salio | 0 |
+
+**9 · Unganisha kifaa.** Uliza aina ya printa na kifaa kinachotuma kazi ikiwa haijulikani. Hakiki kwenye maelekezo ya mtengenezaji kama vinaendana, njia ya kuunganisha na upana wa karatasi. Kwa ruhusa ya mwenye kifaa, jaribu kwanza ukurasa wa majaribio kupitia mfumo wa kifaa. Kisha chagua *Chapisha* kwenye kivinjari, hakiki mwonekano na uchague printa hiyo. Isipoonekana, hifadhi PDF ikiwa inawezekana au mpe mtumiaji risiti ya kufungua baadaye. Taja kinachobaki kujaribiwa.
+
+**Jaribio la karatasi.** Thibitisha kwenye karatasi kuwa namba yote ya oda, jina refu la bidhaa na salio vinaonekana. Hakiki kuwa ukurasa wa pili haujaongezeka bila sababu. Fungua dirisha la kuchapisha tena kisha ughairi. Jumla ibaki TSh 50,000 na rekodi mbili za malipo. Tumia namba ileile kwenye nakala na uweke alama *NAKALA*. Kufungua dirisha au kuhifadhi PDF hakuthibitishi kuwa karatasi imetoka.
+
+**27 · Kaunta nyingi.** Weka ruhusa za kuchapisha kwa duka na kifaa. Tenganisha kazi ya kuchapisha na muamala wa malipo. Jibu likikosekana, onyesha *Haijathibitishwa* na mwombe mhudumu aangalie karatasi kabla ya kurudia. Rekodi aliyetoa nakala, lini na kwa nini. Kabla ya kuanza matumizi, jaribu kukatika kwa muunganisho na kurudi kwake kwenye kila aina ya printa inayotumika.
+
+## English
+
+> I want to print a receipt for each order and issue a copy without counting the payment twice.
+
+**3 · Make a printable receipt.** Use the saved order. Hide menus, other orders and internal notes. Include the actual event date and time where available. Fictional order MFANO-001 for Customer A after handover has four shirts at TSh 12,000 each plus delivery of TSh 2,000. Total TSh 50,000. Deposit TSh 20,000. Final payment TSh 30,000. Balance zero.
+
+**9 · Connect the device.** Ask for the printer model and sending device if unknown. Check the manufacturer's supported pairing, connection and paper width. With the owner's permission, try the device's system test page first. Then use the browser's Print control, inspect the preview and select that printer. If unavailable, save a PDF where supported or supply a receipt the user can reopen. Explain what still needs testing.
+
+**Paper check.** Verify the full reference, a long product name and the balance on paper, with no unintended extra page. Open Print again and cancel. Expect two payment entries totalling TSh 50,000. Reprints keep the order number and carry a *COPY* mark. A dialog or PDF alone cannot establish physical delivery.
+
+**27 · Several counters.** Restrict printing by shop and device. Separate print jobs from payments. If a job's outcome is unknown, show *Unconfirmed* and ask the operator to check the paper before retrying. Log who requested a copy, when and why. Test disconnection and recovery on each supported model before rollout.
+
+
+---
+
+## references/shop-stock.md
+
+# Bidhaa zinazokaribia kuisha · Restocking a shop
+
+> Nataka kujua bidhaa zinazokaribia kuisha kabla wateja hawajazikosa.
+
+## Kiswahili
+
+**3 · Nionyeshe cha kuagiza leo.** Tengeneza daftari au programu inayoonyesha bidhaa, kipimo, zilizopo, zilizokwishaagizwa na kiasi kinachopendekezwa. Katika duka hili la kubuni, kipimo ni kipande kimoja cha sabuni. Vikibaki 8 au pungufu, pendekeza idadi ya kuongeza ili vifike 24. Hakuna vilivyotengwa kwa wateja katika mfano huu.
+
+| Tukio | Vipo dukani | Viko njiani | Pendekezo jipya |
+| --- | ---: | ---: | ---: |
+| Asubuhi | 24 | 4 | 0 |
+| Uza 16 | 8 | 4 | 12 |
+| Mwenye duka amethibitisha agizo la 12 | 8 | 16 | 0 |
+| Pokea vile 4 vya kwanza | 12 | 12 | 0 |
+
+Hesabu pendekezo kwa kutoa vilivyopo na vilivyo njiani kutoka 24. Jibu likiwa chini ya sifuri, pendekeza sifuri. Vipande 8 tu vinaweza kuuzwa kabla ya mzigo kufika. Usitume agizo kwa muuzaji bila idhini.
+
+**9 · Rekebisha kosa.** Kwenye nakala ya jaribio, rudi hatua ya mauzo. Kama viliuzwa 15 badala ya 16, rudisha kipande kimoja kwa rekodi ya sahihisho yenye sababu. Vimebaki 9, pendekezo ni sifuri. Hifadhi historia ya awali. Ikiwa agizo limeshatumwa, mpe mhusika taarifa ya kulikagua kabla ya kulibadili. Kufungua tena ukurasa kusiongeze agizo jipya.
+
+**27 · Wauzaji na matawi.** Tenganisha rekodi kwa duka, bidhaa na kipimo. Seva ikubali muamala mmoja tu wahudumu wawili wakiuza kipande cha mwisho. Rudia taarifa ileile ya kupokea mzigo, idadi isiongezeke mara ya pili. Kabla ya kutumia mapendekezo, linganisha bidhaa tatu na hesabu ya mkono. Rekebisha kiwango cha kuagiza kulingana na matumizi ya duka na muda halisi wa kusubiri mzigo.
+
+## English
+
+> I want to know what to reorder before customers find an empty shelf.
+
+**3 · Show today's order.** Deliver a stock ledger or app with item, unit, on hand, incoming and suggested quantity. In this fictional shop, reorder bars of soap when eight or fewer remain. Target 24. Assume no reservations.
+
+| Event | On hand | Incoming | Suggest |
+| --- | ---: | ---: | ---: |
+| Open | 24 | 4 | 0 |
+| Sell 16 | 8 | 4 | 12 |
+| Owner confirms 12 more ordered | 8 | 16 | 0 |
+| Receive the original four | 12 | 12 | 0 |
+
+At or below the threshold, suggest the greater of zero and target minus on hand minus incoming. Only eight are available for sale before delivery. Obtain approval before sending an order.
+
+**9 · Fix a mistake.** On a separate copy after the sale, correct 16 sold to 15 with a linked adjustment of +1 and a reason. Expect nine on hand, zero suggested. Preserve the original. If an order already went out, flag it for review before changing it. Reopening must never place another order.
+
+**27 · Staff and branches.** Separate shop, item and unit. When two sellers attempt to sell the last bar, accept one sale on the server. Replay a delivery receipt and increase stock once. Compare three products with a physical count before relying on recommendations. Tune the threshold using observed demand and delivery times.
+
+
+---
+
+## references/community.md
+
+# Maji yakikatika · Tracking a water outage
+
+> Maji yakikatika mtaani, nataka tujue nani anafuatilia taarifa na lini tutapata jibu.
+
+## Kiswahili
+
+**3 · Toa namba ya kufuatilia.** Tengeneza fomu fupi ya kuripoti, daftari la mratibu na taarifa ya wananchi. Tumia hali hii ya kubuni. Rekodi iliyohifadhiwa kwenye simu pekee ionyeshe *Inasubiri kutumwa*. Ipe namba ya huduma baada ya mfumo wa mpokeaji kuthibitisha kupokea.
+
+| Kituo | Tatizo | Kumbukumbu | Mhusika | Hatua inayofuata |
+| --- | --- | --- | --- | --- |
+| K-04 | Maji hayatoki | MAJI-017 | Mratibu wa zamu | Taarifa saa 14:00 EAT |
+
+**Ujumbe wa mfano kwa wananchi**
+
+> Kituo K-04 hakitoi maji. Mratibu wa zamu anafuatilia taarifa MAJI-017. Tutatoa taarifa nyingine leo saa 14:00 EAT (saa nane mchana). Muda wa kurejea kwa maji bado haujathibitishwa.
+
+**9 · Fuata mpaka mwisho.** Watu watatu wakiripoti tatizo lilelile wakati mmoja, unganisha taarifa zao baada ya kukagua kituo, muda na tatizo. Tarajia taarifa 3 na kazi 1 iliyo wazi. Mtu mmoja akirudia kutuma baada ya mtandao kukatika, jumla ibaki 3. Bomba linalovuja kituoni hapo linaweza kuhitaji kazi tofauti. Muda wa kutoa taarifa ukipita, onyesha ucheleweshaji kwa mratibu na mpe msimamizi jukumu la kufuatilia. Andika lini maji yalionekana yakitoka tena na aliyethibitisha kabla ya kufunga kazi. Tatizo likirudi, fungua kazi inayohusiana huku ukihifadhi historia.
+
+**27 · Hifadhi faragha.** Onyesha wananchi taarifa za kituo na huduma pekee. Mawasiliano ya mtu yawe ya hiari, kwa idhini yake na muda maalumu wa kuhifadhi. Jaribu kwa taarifa za kubuni. Hakiki kuwa ukurasa wa umma, nakala yake na ujumbe havina jina, simu au anwani ya nyumbani. Kabla ya kuanza, panga anayepokea kila zamu na njia mbadala ya kuripoti bila mtandao. Usiwasiliane na wananchi au mtoa huduma bila ruhusa. Taja kama ni mfano, ujumbe unaosubiri au taarifa iliyopokelewa kweli.
+
+## English
+
+> When water stops flowing, I want our community to know who is following up and when we will hear back.
+
+**3 · Give people a reference.** Build a short report form, a coordinator queue and a public update. A local draft shows *Waiting to send*. Issue a service reference only after the receiving system acknowledges it. Here is a fictional example.
+
+> Water point K-04 has no flow. The duty coordinator is following up on MAJI-017. Our next update is due today at 14:00 EAT. Restoration time remains unconfirmed.
+
+**9 · Follow through.** Review point, time and symptom before linking reports. Three people reporting the same outage should produce three reports and one open job. Retry one interrupted submission and keep three reports. A leak at that point may need a separate job. Flag missed updates and assign follow-up to the supervisor. Record when flow resumed and who verified it before closing. Link a recurrence to the original history.
+
+**27 · Protect privacy.** Public views should contain service details only. Keep optional contact details private with consent and a deletion date. Use fictional data to verify the public page, export and message contain no resident's name, phone or home address. Before launch, arrange shift coverage and an offline reporting route. Get permission before contacting residents or a provider. Distinguish a demonstration, a queued message and an acknowledged report.
+
+
+---
+
 # Topics and exercises
 
 ---
@@ -446,9 +635,9 @@ If a result is inconclusive, retain the safer supported procedure and document t
 
 What should a visitor do first?
 
-1. Build a phone-friendly page. Deliver a working HTML file or its complete code in one block. Write only for customers on the page. Keep file instructions outside the HTML.
-2. Check a narrow screen and the main action. Show any broken link or tell me exactly what still needs testing.
-3. Show me one line to change, how to save a copy and how to check it.
+1. Build a complete interactive site for phones and computers. Let visitors finish the task and see its outcome. Keep public pages open. Give me runnable files and launch steps.
+2. Test three end-to-end journeys on mobile and desktop. Follow controls to results, trigger an error and recover without losing work.
+3. Improve the site and retest. For a new version, change the structure, navigation and interaction while keeping the original and its records intact.
 
 ### Mwanza lunch menu
 
@@ -474,9 +663,9 @@ Tap the question twice. The first tap should show the answer and the second shou
 
 What task should a person finish?
 
-1. Build one complete flow with fictional data. Deliver a file or complete runnable code, how to run it and what I should see. Say which parts are simulated.
-2. Test a second role, a duplicate request and an interruption. Compare records before and after.
-3. Fix the biggest problem. Add a regression test and explain how to restore the previous version.
+1. Build the complete app for mobile and desktop. For business software connect sign-up, login, logout, server roles and persistent records. Deliver runnable source and launch steps.
+2. Test three end-to-end journeys. Check permissions, retry a request, recover from interruption and reopen the saved records.
+3. Fix defects and add regression tests. For another version, change the layout and interaction while preserving prior work. Verify saved records again.
 
 ### Soap shop
 
@@ -502,7 +691,7 @@ Add tickets 7, 8 and 9 in that order. Tap “Next” twice. The person with tick
 
 What problem should this solve?
 
-1. Answer my question with a calculation or working table. For a new venture, draft a concrete offer and a free demand test. Keep sales distinct from profit. Never invent costs.
+1. For software build the full product with accounts, permissions and persistent server records. For figures give a table. For a new venture draft an offer and a free demand test.
 2. Independently check the numbers or main assumption. Show one changed condition, such as a return.
 3. Make a version I can reuse tomorrow. Identify one fact that could change the decision.
 

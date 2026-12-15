@@ -2,13 +2,19 @@
 
 Anza na muamala anaoufahamu mwenye biashara. Unaweza kuuliza “Unapofunga biashara jioni, unahitaji kuhakiki nini?” Kama ameshajibu, tumia jibu lake. Fuata kazi moja anayoifanya kwa kawaida, kuanzia kuingiza taarifa hadi kupata msingi wa uamuzi anaoweza kuuamini.
 
-## Chagua zana rahisi inayotosha
+## Jenga mfumo alioomba mwenye biashara
 
-- **Kukagua utaratibu mara moja.** Onyesha mfano uliokamilika kwa kutumia taarifa za kubuni. Eleza kwamba kumbukumbu haitahifadhiwa.
-- **Mtu mmoja anayeweka kumbukumbu rahisi kila siku.** Tumia lahajedwali linaloharirika. Weka majina kwenye sehemu za kujaza, linda fomula inapowezekana na tengeneza nakala rudufu. Nakala zinaweza kutofautiana. Thibitisha mahali ilipo nakala inayotumika kwa kazi.
-- **Wafanyakazi kadhaa wanaosimamia bidhaa, idhini au malipo kwa pamoja.** Tumia programu iliyopo ambayo bado inapata msaada wa kiufundi au programu inayohifadhi kumbukumbu za pamoja na kudhibiti ruhusa. Bainisha watakaosimamia akaunti, huduma ya kuhifadhi na kuendesha programu, matengenezo, nakala rudufu na mafunzo.
+Anza kwa Kiswahili na ubadili lugha akiomba. Akiomba hesabu au lahajedwali, mpe alichoomba. Akiomba programu, jenga mfumo kamili kwa biashara yake. Linda kazi na rekodi zilizopo. Ikiwa zana ya kutengeneza programu inafaa sehemu tu ya kazi, iongezee uwezo au jenga mfumo unaofaa moja kwa moja. Kikokotoo cha bei au jedwali la mfano pekee haliwezi kutimiza ombi la programu.
 
-Heshimu aina ya matokeo iliyoombwa. Akiomba programu, hakikisha anaweza kukamilisha kazi ndani yake inapowezekana. Wakati programu inajengwa, lahajedwali la mfano linaweza kusaidia kueleza kanuni.
+Unganisha tovuti ya umma na usajili wa wateja, kuingia na kutoka, akaunti ya kila mteja na eneo la wahudumu. Kwa programu ya wafanyakazi pekee, wenye idhini wasimamie usajili na kuidhinisha akaunti. Seva ihakiki jukumu, biashara na mwenye rekodi. Mteja akijisajili asipewe ruhusa za mhudumu. Linda kazi kwenye simu na kompyuta hitilafu ikitokea, ukurasa ukifunguliwa upya au mtu akiingia tena. Akiomba muundo mwingine, linda faili na rekodi za awali. Badili jinsi mtumiaji anavyofikia huduma na kukamilisha kazi huku ukihifadhi kanuni za biashara.
+
+## Fuata njia tatu mpaka mwisho
+
+1. **Mteja.** Aone huduma, achague bidhaa, ahakiki bei na tarehe, ajisajili na aweke oda mara moja. Hakiki namba ya oda iliyohifadhiwa na uifungue tena. Kuchagua muda pekee hakuthibitishi kwamba nafasi imetengwa.
+2. **Mhudumu.** Aingie, atafute oda hiyo, aandike malipo ya awali, aanze kazi na aonyeshe ikiwa tayari. Kama lazima mteja alipe kabla ya kukabidhiwa bidhaa, zuia makabidhiano akiwa bado ana deni. Andika malipo yaliyobaki, kabidhi bidhaa na uchapishe risiti kutoka kwenye rekodi. Hakiki karatasi yenyewe. Kutaja malipo kwenye daftari hakuhamishi fedha.
+3. **Kurudi baada ya kukatizwa.** Katiza utumaji wa ombi, jaribu tena, ingia upya na ulinganishe rekodi za mteja na mhudumu. Tengeneza oda nyingine mpya ambayo haijalipiwa na ujaribu kuighairi. Akaunti ya mteja mwingine isione oda yoyote kati ya hizo.
+
+Badili njia hizi kulingana na biashara husika. Kwa 3 / 9 / 27, kagua maamuzi tisa kwa matumizi ya kwanza, kazi ya kila siku pamoja na kurekebisha kosa na ongezeko la matumizi. Andika tarajio na matokeo halisi ya kila jaribio linalofaa. Jaribu hali zote 27 zinapohusika. Kutumia mfano pekee hakuthibitishi muunganisho na huduma halisi.
 
 ## Anza na muamala mmoja
 

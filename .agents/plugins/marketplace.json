@@ -1,0 +1,17 @@
+{
+  "name": "ikn-studio",
+  "plugins": [
+    {
+      "name": "i-know-nothing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/i-know-nothing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

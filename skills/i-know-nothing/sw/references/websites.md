@@ -2,23 +2,25 @@
 
 Anza kwa kujua anachohitaji kufanya mgeni na jinsi mwenye tovuti atakavyoitunza. Kabla ya kubadili chochote, kagua faili, kurasa, mwonekano wa chapa na hatua zinazofanya kazi sasa. Linda kinachofanya kazi.
 
-## Toleo la kwanza
+## Jenga tovuti kulingana na wazo
 
-Mtu akisema “nataka tovuti” bila kueleza hatua ya mgeni, muulize angependa mgeni afanye nini. Mpe mara moja mfano wa faragha anaoweza kuhariri. Kwa mtu anayetumia simu na ana bando dogo, ukurasa mmoja unaobeba kila kinachohitajika unaweza kutosha.
+Sentensi moja inatosha kuanza. Tumia Kiswahili isipokuwa mtu akiomba lugha nyingine. Mgeni aone mara moja jinsi ya kuanza kazi iliyomleta. Uliza swali moja iwapo jibu litabadili kazi. Linda msimbo, rekodi na maamuzi yaliyopo. Kabidhi tovuti yote inayofanya kazi, msimbo wa kuhariri, hatua za kuifungua na vipimo. Weka maelekezo ya usakinishaji nje ya kurasa za wateja.
 
-Ukiweza kuunda faili, tengeneza faili la HTML, lifungue na ujaribu kama linafanya kazi, kisha umpe. Kama unaweza kutoa maandishi tu, akishataja anachouza au huduma anayotoa na hatua ya mgeni, mpe msimbo kamili wa HTML. Akiuhifadhi kama `index.html`, ukurasa ufanye kazi bila kuhitaji faili nyingine.
+**Tovuti ya umma.** Watu waone maudhui na kuyatumia bila kujisajili. Kwenye tovuti ya mpiga picha, mgeni aweze kuchagua aina ya hafla, kufungua albamu, kurudi bila kupoteza chaguo lake na kuandaa ujumbe kuhusu hafla hiyo. Kwenye menyu, mgeni abadili idadi ya vyakula na kupata makadirio ya gharama. Akihitaji kuagiza, jenga njia ya kutuma na kuhifadhi oda ili mwenye biashara aipate. Kuona gharama pekee hakumaanishi oda imewekwa.
 
-Weka ukurasa ujipange kulingana na upana wa skrini ya simu. Chagua rangi za maandishi na mandharinyuma zinazorahisisha kusoma. Bainisha lugha ya ukurasa, kichwa na hatua inayofuata. Kwa mwenye simu isiyo na programu ya kuhariri faili, eleza kwa lugha rahisi atakachoona. Onyesha badiliko moja maalumu na namna ya kulikagua. Usiambie mtu kuwa ameunda tovuti kwa kuandika maneno kwenye programu ya kuandika madokezo.
+**Huduma ya biashara.** Unganisha ukurasa wa huduma na usajili wa wateja, kuingia, kutoka na eneo la wahudumu. Seva ihakiki ruhusa na ihifadhi rekodi hata baada ya mtu kutoka. Kazi isipolingana na zana ya kujenga tovuti iliyopo, jenga kwa kuzingatia mahitaji halisi. Kila kitufe kifanye kazi au kieleze kwa nini hakipatikani.
 
-### Mfano wa kibanda cha kubuni
+**Toleo jingine.** Tumia folda mpya. Linda toleo lililopo na rekodi zake. Linganisha ukurasa wa kwanza, vitufe na hatua za matumizi. Tovuti moja ya kufua inaweza kuanza kwa orodha ya nguo na bei kisha mteja achague muda. Nyingine inaweza kuanza na sehemu ya kuchagua vazi na kufungua oda inayomruhusu kubadili idadi na kuona jumla papo hapo. Badili hatua za matumizi, mpangilio na mwonekano. Hifadhi bei, lugha, ruhusa na kanuni za biashara. Kwa marekebisho, boresha toleo alilochagua na uhifadhi njia ya kulirejesha.
 
-- **Jina la muuzaji** — Kibanda cha Maembe 01
-- **Bidhaa na bei** — Maembe matatu yaliyoiva kwa shilingi 2,000
-- **Jinsi ya kununua** — Uliza kibandani
+## Jaribu njia tatu za matumizi
 
-Weka jina juu ya maelezo ya bidhaa. Acha nafasi ya kusoma idadi na bei pamoja. Weka maelekezo ya kununua karibu nayo kwa maandishi ya kawaida. Tumia kitufe pale tu kinapofanya jambo. Hakikisha mwenye tovuti anaweza kufikia msimbo aliohariri au zana iliyotengeneza ukurasa.
+Kwa biashara ya kufua, tumia mfano wa kubuni wa TSh 1,500 kwa shati na TSh 2,500 kwa suruali isipokuwa mwenye biashara akitoa bei zake.
 
-Mwache abadili maembe matatu yawe manne, ahifadhi nakala mpya na aifungue kando. Hakiki kwamba idadi imebadilika, bei imebaki ileile na nakala ya awali bado inapatikana. Tumia taarifa za kubuni ikiwa hakuna zilizoidhinishwa kuonyeshwa hadharani.
+1. Mteja achague mashati mawili na suruali moja, ahakiki jumla ya TSh 5,500, ajisajili, achague siku na aweke oda moja. Tafuta oda kwa namba yake.
+2. Mhudumu aingie, atafute oda hiyo, arekodi TSh 2,000 na aone salio la TSh 3,500. Akamilishe kazi, arekodi kiasi kilichobaki, akabidhi nguo na ahakiki risiti.
+3. Mteja aliyekatizwa aingie tena, aone hali ileile ya oda bila deni na atoke. Mteja mwingine asiweze kuona oda hiyo.
+
+Badili njia kulingana na matumizi halisi. Kwa mpiga picha jaribu kutafuta albamu, kuandaa ujumbe na kurudia chaguo la awali. Kagua maamuzi tisa kwa matumizi ya kwanza, kazi ya kila siku pamoja na kurekebisha kosa na ongezeko la matumizi. Jaribu hali zote 27 zinapohusika. Taja kilichohakikiwa kwenye kivinjari, seva na kifaa halisi.
 
 ## Hakikisha mgeni anaweza kukamilisha anachoahidiwa
 

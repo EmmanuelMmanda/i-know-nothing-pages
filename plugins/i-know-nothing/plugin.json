@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "i-know-nothing",
+  "version": "2.0.0",
+  "description": "From a brief in Kiswahili or English, build and check usable software. Includes a local generator for service orders.",
+  "author": {
+    "name": "Emmanuel Mmanda",
+    "url": "https://emmanuelmmanda.github.io/i-know-nothing-pages/"
+  },
+  "homepage": "https://emmanuelmmanda.github.io/i-know-nothing-pages/",
+  "repository": "https://github.com/EmmanuelMmanda/i-know-nothing-pages",
+  "keywords": [
+    "kiswahili",
+    "orders",
+    "websites",
+    "testing"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "I Know Nothing",
+        "shortDescription": "Build working order websites",
+        "longDescription": "Turn a short idea into a working project with a guided check, in Kiswahili by default or English on request. For learners and small businesses, the included Node.js 24 generator builds local shop or laundry websites with customer access, staff workspaces, balances and receipts. Other workflows need custom work by the assistant. Execution and preview depend on the tools available. Payments are recorded manually. Hosting and physical printer setup are separate.",
+        "developerName": "Emmanuel Mmanda",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Interactive websites",
+          "Order management",
+          "Workflow tests"
+        ],
+        "websiteURL": "https://emmanuelmmanda.github.io/i-know-nothing-pages/",
+        "privacyPolicyURL": "https://emmanuelmmanda.github.io/i-know-nothing-pages/privacy.html",
+        "supportURL": "https://github.com/EmmanuelMmanda/i-know-nothing-pages/issues",
+        "composerIcon": "./assets/mark.svg",
+        "logo": "./assets/mark.svg",
+        "brandColor": "#191917",
+        "brandColorDark": "#FFD32F",
+        "defaultPrompt": [
+          "Nataka tovuti ya kufua nguo Dar es Salaam. Wateja waweke oda, walipe kwa awamu na wachukue nguo zikiwa tayari.",
+          "Nina duka la vifaa vya shule. Nijengee mfumo wa oda, malipo na risiti.",
+          "Tengeneza toleo lingine lenye mpangilio tofauti. Hifadhi kazi yangu ya kwanza na ujaribu matoleo yote mawili."
+        ]
+      },
+      "publication": {
+        "translations": {
+          "sw-TZ": {
+            "subtitle": "Jenga tovuti ya kupokea oda",
+            "description": "Eleza wazo lako kwa sentensi moja. Tengeneza tovuti ya duka au huduma ya kufua nguo, kisha jaribu kuweka oda na kuifuatilia hadi inapokabidhiwa. Unahitaji Node.js 24 kuendesha programu kwenye kompyuta. Mhudumu anaandika kiasi alichopokea. Programu haichukui pesa."
+          }
+        }
+      }
+    }
+  }
+}

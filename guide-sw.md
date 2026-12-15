@@ -1,4 +1,4 @@
-# I Know Nothing · 5164d2a8e10d
+# I Know Nothing · ad08842044c7
 
 ---
 
@@ -897,27 +897,27 @@ Tengeneza programu ya kujisomea inayopanga maswali ya kesho kulingana na mada ni
 
 ---
 
-# Eleza sehemu kwa tikiti maji
+# Msaada wa kusoma nyumbani
 
-Nataka kumsaidia mtoto kuelewa robo na nusu kwa kutumia tikiti maji bila kumpa jibu.
+Nataka kumsaidia mtoto wangu kuelewa habari fupi kwa kusoma pamoja kila jioni.
 
-Niandalie mchezo wa karatasi wa kufanya pamoja nyumbani. Chora maduara mawili sawa kuwakilisha matikiti, moja likiwa na sehemu 2 sawa na lingine sehemu 4 sawa.
+Nipe njia ya kusoma naye kwa dakika kumi kila jioni. Nitatumia kifungu kutoka kitabu chake bila kuweka taarifa binafsi.
 
 ## Mambo ya kuzingatia
 
-- Nipe swali moja la kuuliza kabla ya kuonyesha jibu. Mtoto anaweza kuonyesha kwa kidole.
-- Tenganisha majibu ya mzazi na mchoro wa mtoto. Acha mtoto atabiri na ajaribu kwanza.
-- Tufanye zoezi bila kutuma jina, picha, sauti au majibu ya mtoto.
+- Anza na kifungu nilichotoa na uliza swali moja kuhusu wazo kuu.
+- Subiri jibu kabla ya kutoa kidokezo. Taja sentensi inayosaidia bila kutoa jibu.
+- Nisaidie kutambua tofauti kati ya kukumbuka neno na kuelewa habari.
 
 ## Jinsi ya kuhakiki
 
-- Funika majibu. Mtoto aonyeshe kipande 1 kati ya 4 na kipande 1 kati ya 2 kwenye michoro.
-- Akidhani 1/4 ni kubwa kwa kuwa 4 ni kubwa kuliko 2, mwombe alinganishe vipande kwa kuvilaza kimoja juu ya kingine.
-- Mpe robo 2 za karatasi aziweke juu ya nusu. Zifunike nusu nzima bila kupishana. Mwache aeleze alichoona.
+- Bila kifungu, niombe nikitoe.
+- Nikitaja jambo lisilokuwamo, niulize nimetumia sentensi gani.
+- Tukimaliza, pendekeza swali jipya la kujaribu kesho.
 
 ## Ukitaka kutengeneza programu
 
-Unda mchezo unaofanya kazi bila intaneti wa kuburuta vipande vya tikiti na kujaribu mafumbo mapya.
+Tengeneza ukurasa wa kusoma pamoja unaofanya kazi kwenye simu, wenye vifungu, maswali na vidokezo bila kukusanya taarifa za mtoto.
 
 ---
 

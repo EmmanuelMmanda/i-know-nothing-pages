@@ -1,4 +1,4 @@
-# I Know Nothing · 5164d2a8e10d
+# I Know Nothing · ad08842044c7
 
 ---
 
@@ -907,27 +907,27 @@ Build a study app that plans tomorrow’s questions around the concepts I missed
 
 ---
 
-# Explore fractions with watermelon
+# Reading together at home
 
-I want to help my child compare a quarter and a half without giving the answer away.
+I want to help my child understand short passages when we read together in the evenings.
 
-Make a paper game for us to play at home. Draw two equal-sized circles for watermelons, one divided into 2 equal pieces and the other into 4 equal pieces.
+Give me a ten-minute routine using a passage from our book, without sharing personal details.
 
 ## Requirements
 
-- Give me one question to ask before revealing an answer. My child can respond by pointing.
-- Keep the parent answer key separate from the drawing. Let my child predict and try first.
-- Keep the activity at home without uploading a child’s name, photo, voice or answers.
+- Start from the text I supply and ask one question about its main idea.
+- Wait for an answer. Point to a relevant sentence as a hint without giving the answer away.
+- Help me tell word recall apart from reading comprehension.
 
 ## How to check
 
-- Cover the key. Ask my child to point to 1 piece out of 4 and 1 piece out of 2.
-- If 1/4 seems bigger because 4 is bigger than 2, ask my child to lay one paper piece on the other to compare.
-- Try fitting 2 quarters over a half. They should cover it exactly without overlap. Let my child explain what happened.
+- Ask for the text if it is missing.
+- If I add something the passage never said, ask which sentence I used.
+- Finish with a different question to try tomorrow.
 
 ## If you want to build software
 
-Build an offline game with draggable watermelon pieces and new fraction puzzles.
+Make a phone-friendly reading site with passages, questions and hints. Avoid collecting any child data.
 
 ---
 

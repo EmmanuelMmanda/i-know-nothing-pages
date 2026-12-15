@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Oda ya fulana</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="quote.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 80 76" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+      <path fill="#ffd15a" d="M27 5 6 16 2 33l14 6 4-8v39h40V31l4 8 14-6-4-17L53 5Q40 11 27 5Z"/>
+      <path d="M27 5a13 13 0 0 0 26 0M20 62h40M4 26l14 6m44 0 14-6M43 28h11v9l-5 3-6-3Z"/>
+    </svg>
+    <div>
+      <p data-en="Price estimate">Makadirio ya bei</p>
+      <h1 data-en="T-shirt order">Oda ya fulana</h1>
+    </div>
+    <button id="language" lang="en">English</button>
+  </header>
+
+  <noscript>Washa JavaScript kuhesabu gharama. Enable JavaScript to calculate the cost.</noscript>
+  <form autocomplete="off">
+    <div>
+      <label for="quantity" data-en="Number of shirts">Idadi ya fulana</label>
+      <input id="quantity" value="4" inputmode="numeric" aria-describedby="quantityError">
+      <small id="quantityError"></small>
+    </div>
+    <div>
+      <label for="price" data-en="Price per shirt (TSh)">Bei ya fulana moja (TSh)</label>
+      <input id="price" value="12000" inputmode="numeric" aria-describedby="priceError">
+      <small id="priceError"></small>
+    </div>
+    <div>
+      <label for="delivery" data-en="Delivery per order (TSh)">Usafirishaji kwa oda (TSh)</label>
+      <input id="delivery" value="2000" inputmode="numeric" aria-describedby="deliveryError">
+      <small id="deliveryError"></small>
+    </div>
+    <button id="reset" type="button" data-en="Reset example">Rudisha mfano</button>
+  </form>
+
+  <section aria-labelledby="summary">
+    <h2 id="summary" data-en="Estimate">Makadirio</h2>
+    <dl>
+      <div><dt id="items"></dt><dd id="subtotal"></dd></div>
+      <div><dt data-en="Delivery">Usafirishaji</dt><dd id="fee"></dd></div>
+    </dl>
+    <output for="quantity price delivery" aria-live="polite" aria-atomic="true">
+      <span data-en="Total">Jumla</span>
+      <strong id="total"></strong>
+    </output>
+    <button id="print" disabled>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M6 8V2h12v6M6 17H2V8h20v9h-4M6 14h12v8H6zM16 11h2"/>
+      </svg>
+      <span data-en="Print">Chapisha</span>
+    </button>
+  </section>
+
+  <footer data-en="Example only. Reloading restores the sample values. No order is sent.">Huu ni mfano. Ukifungua upya, namba za mfano zitarudi. Hakuna oda inayotumwa.</footer>
+</main>
+</body>
+</html>

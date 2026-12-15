@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="-2 -2 56 56" role="img" aria-labelledby="title">
+  <title id="title">I Know Nothing.</title>
+  <g transform="rotate(-9 26 26)" fill="none" stroke="#191917" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#ffd32f" d="M26 2l6 10 11-5-2 12 10 6-11 5 3 13-12-4-6 11-5-11-12 4 3-12-10-6 10-5L8 8l12 4Z"/>
+    <path stroke-width="4" d="M21 21v4m10-4v4"/>
+    <path d="M19 30q6 8 14-1"/>
+  </g>
+</svg>

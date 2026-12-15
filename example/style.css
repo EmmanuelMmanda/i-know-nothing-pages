@@ -1,0 +1,164 @@
+:root {
+  --paper: #faf7ee;
+  --ink: #192e2a;
+  --green: #15473d;
+  --accent: #ffd15a;
+  --error: #a2251b;
+  --edge: #948f82;
+  --gap: clamp(1rem, 4vw, 2.75rem);
+  --round: .7rem;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.4 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+* { box-sizing: border-box }
+body, h1, h2, p, dd { margin: 0 }
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 7vh, 5rem) var(--gap);
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: var(--gap);
+}
+main > * { min-width: 0; overflow-wrap: anywhere }
+header, footer, noscript { grid-column: 1 / -1 }
+header {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-bottom: 1.6rem;
+  border-bottom: 2px solid;
+}
+header svg { width: 4.6rem; transform: rotate(-9deg) }
+header p {
+  font-weight: 700;
+  font-size: .79rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+h1 {
+  font: bold clamp(2rem, 5vw, 3rem)/1.1 Georgia, serif;
+  letter-spacing: -.035em;
+}
+button, input {
+  min-height: 2.875rem;
+  border-radius: var(--round);
+  border: 1px solid var(--edge);
+  background: white;
+  color: inherit;
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  padding: .5rem 1rem;
+  font-weight: 650;
+}
+button:hover:enabled { border-color: currentColor }
+button:active:enabled { transform: translateY(1px) }
+:focus-visible {
+  outline: 3px solid #005fbd;
+  outline-offset: 3px;
+}
+#language { margin-left: auto; background: transparent }
+form { display: grid; align-content: start; gap: 1.3rem }
+label { display: block; margin-bottom: .45rem; font-weight: 630 }
+input {
+  width: 100%;
+  min-width: 0;
+  padding: .65rem .9rem;
+  font-size: 1.25rem;
+}
+input[aria-invalid="true"] { border: 2px solid var(--error) }
+small { color: var(--error); display: block; font-size: .92rem }
+small:not(:empty) { margin-top: .5rem }
+#reset {
+  justify-self: start;
+  border: 0;
+  background: transparent;
+  padding-inline: 0;
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
+section {
+  align-self: start;
+  border-radius: 1rem 1rem 0 0;
+  background: var(--green);
+  color: white;
+  padding: clamp(1.4rem, 4vw, 2.125rem);
+  position: relative;
+}
+section::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: .5rem;
+  background: radial-gradient(circle at center bottom, var(--paper) .36rem, transparent .4rem) center / 1.35rem 100%;
+}
+h2 { font-size: 1.4rem; font-weight: 650 }
+dl {
+  margin: 1.35rem 0;
+  padding: 1.35rem 0;
+  display: grid;
+  gap: .85rem;
+  border-block: 1px dashed #a5bfb6;
+}
+dl div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .75rem;
+  justify-content: space-between;
+}
+dd { margin-left: auto; font-weight: 650 }
+strong {
+  display: block;
+  font-size: clamp(1.5rem, 3.6vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -.03em;
+  margin-top: .25rem;
+}
+section:has(:disabled) strong { font-size: 1.25rem }
+#print {
+  margin-top: 1.5rem;
+  width: 100%;
+  min-height: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  background: var(--accent);
+  color: var(--ink);
+  border-color: transparent;
+}
+#print svg { width: 1.35rem }
+#print:hover:enabled { background: #ffdf8c }
+#print:focus-visible { outline-color: white }
+#print:disabled { background: #bccbc6; cursor: default }
+footer { color: #53625b; font-size: .9rem; text-align: center }
+
+@media (max-width: 46rem) {
+  main { max-width: 33rem; grid-template-columns: 1fr; row-gap: 1.25rem; padding-block: 1.25rem }
+  header { gap: .6rem; padding-bottom: 1.2rem }
+  header svg { width: 3.25rem }
+  header p { font-size: .72rem }
+  h1 { font-size: clamp(1.55rem, 6.5vw, 2rem) }
+  #language { padding-inline: .75rem }
+  form { gap: .8rem }
+  input { padding: .5rem .8rem }
+  #reset { margin-block: -.3rem }
+  dl { margin: .9rem 0; padding: .9rem 0; gap: .6rem }
+  #print { margin-top: 1rem }
+}
+@media (max-width: 23rem) {
+  header svg { display: none }
+}
+@media print {
+  :root, section { color: black; background: white }
+  main { display: block; padding: 0 }
+  section { padding-inline: 0 }
+  form, button, #print, footer, section::after { display: none }
+}

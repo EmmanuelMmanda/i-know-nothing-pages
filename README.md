@@ -1,65 +1,64 @@
 ![I Know Nothing. Sikujua. Sasa najua.](docs/brand/banner.svg)
 
-[English](#english) · [Mifano ya mawazo](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/examples) · [Jinsi ya kutumia](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/help)
+[English](#english) · [Mifano](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/examples) · [Jinsi ya kutumia](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/help)
 
 # Una wazo. Utamwambiaje AI?
 
-**I Know Nothing** hukusaidia kuandika maelekezo ya kina kwa AI (*prompt*). Eleza unachotaka kwa maneno yako. Soma maelekezo utakayopata, yarekebishe ukipenda, kisha yanakili na uyabandike kwenye gumzo la AI unayoitumia.
+**[Andika wazo lako](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/home)** kwa sentensi moja. I Know Nothing itakuandalia *prompt* yenye maelekezo ya kumpa AI, viungo vya kusoma zaidi na njia ya kuhakiki jibu.
 
-**[Andika wazo lako](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/home)**
+> Napokea oda kwa WhatsApp. Wateja hulipa kidogo kidogo. Nataka mfumo wa kunionyesha kila mteja amebakiza kiasi gani.
 
-Huhitaji akaunti wala kusakinisha chochote hapa. Tovuti hutayarisha maandishi kwenye kifaa chako. Wewe ndiye unayeamua utume nini na kwa nani.
+1. Chagua **Andaa prompt** au [fungua mfano wa duka](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/orders).
+2. Soma maelekezo. Badili unachotaka, kisha chagua **Nakili prompt**. Viungo vya GitHub vinanakiliwa pia.
+3. Bandika kwenye gumzo la AI unayotumia. Kagua maandishi kisha utume. Ukipata jibu, lijaribu.
 
-## Mfano wa mwenye duka
+## Kwa nini viungo vinafaa?
 
-**Wazo lako**
+Tuseme umeandika malipo ya TSh 20,000 kwa oda ya TSh 50,000. Mtandao unakatika. Ukijaribu tena, malipo yatahesabiwa mara ngapi?
 
-> Napokea oda kwa WhatsApp. Wateja hunilipa kidogo kidogo. Nataka mfumo wa kufuatilia madeni na kuchapisha risiti.
+| Unachotaka kujua | Mahali pa kuangalia |
+| --- | --- |
+| Mteja anadaiwa kiasi gani? | [Mfano wa hesabu](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/main/skills/i-know-nothing/references/order-book.md#kiswahili) unaonyesha salio la **TSh 30,000**. |
+| Nikirudia ombi la kuhifadhi malipo yaleyale? | [Jaribio la kurudia ombi](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/d8f2a25b93430c2e97629e4acaaa6e7cb088a3eb/skills/i-know-nothing/scripts/src/journeys.test.mjs#L174-L186) linaonyesha jinsi ya kuhakiki kuwa malipo yamehesabiwa mara moja. |
+| Nikifungua oda kesho? | [Jaribio la kufungua tena](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/d8f2a25b93430c2e97629e4acaaa6e7cb088a3eb/skills/i-know-nothing/scripts/src/journeys.test.mjs#L209-L233) linaonyesha jinsi ya kuhakiki bei ya awali na historia ya malipo. |
 
-**Ongeza maelezo yanayokuhusu**
+Hivyo ndivyo tunavyotumia [3 / 9 / 27](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/main/skills/i-know-nothing/references/engineering.md#kiswahili). Tunajiuliza maswali tisa katika hali tatu. Kwa mfano, oda inaonyeshaje salio baada ya malipo ya kwanza, baada ya hitilafu, na wahudumu wawili wanapofungua oda hiyo kwa wakati mmoja?
 
-> Ninatumia simu. Kwa majaribio tumia oda ya TSh 50,000 na malipo ya awali ya TSh 20,000.
+Herufi kama **[A]** inaunganisha hatua na chanzo chake. AI ikishindwa kufungua viungo, chagua **Marejeo → Nakili prompt na marejeo** ili ibandikwe pamoja na sehemu husika. Mifano inaonyesha **jinsi ya kujaribu**. Hakiki mfumo uliopewa kwa taarifa za kubuni.
 
-**Mfano wa maelekezo baada ya kuyahariri**
-
-> Nijengee mfumo nitakaotumia dukani kwenye simu. Nikiweka oda, niweze kurekodi kila malipo, kuona salio na kuchapisha risiti. Nikifungua tena oda, nione historia yake yote.
->
-> Tumia oda ya mfano ya TSh 50,000. Nikirekodi TSh 20,000, salio liwe TSh 30,000. Nikibonyeza kitufe cha kuhifadhi mara mbili, malipo yahesabiwe mara moja tu. Nionyeshe ulivyojaribu na sehemu ambazo bado zinahitaji kujaribiwa.
-
-**Ukijaribu mfumo na kugundua tatizo, lieleze kwa maneno yako**
-
-> Salio ni sahihi, lakini nikifungua tena oda sioni malipo ya awali.
-
-Rudi kwenye [maelekezo yako](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea). Eleza kilichotokea. Nakili maelekezo mapya na uyabandike kwenye gumzo lilelile. Hivyo unaweza kuomba AI isahihishe kasoro bila kuanza upya.
-
-**Jaribu kwa kazi yako.** Mwanafunzi anaweza kuomba maswali kutoka kwenye dondoo zake. Mzazi anaweza kupanga gharama za shule kwa tarehe za malipo. Anza na unachohitaji na ueleze jinsi utakavyojua umefanikiwa.
+Kuna tatizo? Chagua **Endelea na AI** kwenye ukurasa wa prompt yako. Andika *“Nikifungua oda tena, sioni malipo ya awali.”* Bandika prompt mpya kwenye gumzo lilelile, kisha jaribu tena.
 
 ## English
 
-**I Know Nothing turns your idea into a detailed prompt for the AI you choose.** Write one sentence. Add who it’s for and any constraints if they matter. Read the prompt, edit it and paste it into your AI chat.
+**[Start with one sentence](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/home)** or try [shop orders](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/orders), [exam practice](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/study) or [school expenses](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/school).
 
-**[Start with your idea](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/home)** · [Browse examples](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/examples) · [How it works](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/help)
+1. Choose **Create my prompt**. You get instructions for your AI, links to the relevant guides or tests and a way to check the result.
+2. Edit any line. Choose **Copy prompt** and paste it into your AI chat. The links travel with the text. If your AI cannot open GitHub, choose **References → Copy prompt and sources** to include the cited passages.
+3. Try the result. If something goes wrong, choose **Follow up** on the prompt page. Describe what happened and paste the new request into the same chat.
 
-| When | What to write |
-| --- | --- |
-| Your idea | “Customers pay for shop orders in instalments. I need to track balances and print receipts.” |
-| An example of a useful instruction | “Build a phone-friendly order book. Record TSh 20,000 against a TSh 50,000 order. Check that the TSh 30,000 balance and payment history survive reopening. Show the test and identify anything you couldn’t verify.” |
-| After trying the result | “The balance is right, but earlier payments disappear when I reopen the order.” |
+**Try [3 / 9 / 27](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/main/skills/i-know-nothing/references/engineering.md#english) on one order.** Ask nine questions at three stages. Here’s one about the balance. First, [record TSh 20,000 on a TSh 50,000 order](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/main/skills/i-know-nothing/references/order-book.md#english). Expect TSh 30,000 due. Then [reopen the order](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/d8f2a25b93430c2e97629e4acaaa6e7cb088a3eb/skills/i-know-nothing/scripts/src/journeys.test.mjs#L209-L233) after an interruption. Finally, simulate two [simultaneous requests for the same payment](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/d8f2a25b93430c2e97629e4acaaa6e7cb088a3eb/skills/i-know-nothing/scripts/src/journeys.test.mjs#L174-L186). Check that it counts once. These examples show what to test. Run the checks on the work your AI delivers.
 
-[Return to your prompt](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea), describe what you observed and copy the follow-up into the same AI chat. Try the failing step again. You can use the same approach for a study plan, a family budget or a new website.
-
-**Faragha · Privacy** — Ondoa majina, namba za simu na siri kabla ya kushiriki. The page prepares text in your browser without signing you in or calling an AI. Your chosen AI service processes what you send under its own policies. [Soma zaidi · Read more](https://emmanuelmmanda.github.io/i-know-nothing-pages/privacy.html)
-
-## Ukiamua kusakinisha · Optional installation
+**Faragha · Privacy**
+Huhitaji akaunti hapa. Prompt inaandaliwa kwenye kifaa chako. Ondoa taarifa binafsi kabla ya kutuma.
+This page prepares your prompt in your browser. You choose what to send to an AI service. [Soma zaidi · Read more](https://emmanuelmmanda.github.io/i-know-nothing-pages/privacy.html)
 
 <details>
-<summary>Tumia mwongozo kwenye ChatGPT au Codex · Use the guide in ChatGPT or Codex</summary>
+<summary>Miongozo na vipakuliwa · Optional guides and downloads</summary>
 
-[Maelekezo ya Kiswahili](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/install) · [English setup](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/install) · [i-know-nothing-plugin.zip](https://emmanuelmmanda.github.io/i-know-nothing-pages/i-know-nothing-plugin.zip)
+Unaweza kuanza bila kusakinisha chochote. Kwa matumizi ya mara kwa mara, chagua njia inayokufaa.
 
-**ChatGPT** — Ukiona **Plugins → Add ZIP file** kwenye kivinjari, chagua faili la plugin, likague kisha ukamilishe usakinishaji. Fungua gumzo jipya na ueleze wazo lako. Ikihitajika, andika `@` na uchague **I Know Nothing**.
+| Kazi · Task | Kiswahili | English |
+| --- | --- | --- |
+| Soma mwongozo · Read the handbook | [Mwongozo](https://emmanuelmmanda.github.io/i-know-nothing-pages/guide-sw.md) | [Handbook](https://emmanuelmmanda.github.io/i-know-nothing-pages/guide-en.md) |
+| Tumia plugin · Use the plugin | [Jinsi ya kusakinisha](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/install) | [Setup](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/install) |
+| Anza mradi · Start a project | [Codex ZIP](https://emmanuelmmanda.github.io/i-know-nothing-pages/codex-sw.zip) | [Codex ZIP](https://emmanuelmmanda.github.io/i-know-nothing-pages/codex-en.zip) |
 
-On ChatGPT web, use **Plugins → Add ZIP file** where available. Select the plugin ZIP, review it and confirm. Start a new chat with your idea. Type `@` and select **I Know Nothing** if needed. Personal imports require manual updates. This download does not establish a public OpenAI listing.
+[Pakua ukurasa utumie bila intaneti · Get the offline page](index.html) — Chagua **Download raw file** kisha ufungue faili kwenye kivinjari. You can prepare the prompt offline. Opening a GitHub link requires internet access.
+
+</details>
+
+<details>
+<summary>Kwa watengenezaji wa programu · Local setup</summary>
 
 **Codex CLI**
 
@@ -68,18 +67,12 @@ codex plugin marketplace add EmmanuelMmanda/i-know-nothing-pages
 codex plugin add i-know-nothing@ikn-studio
 ```
 
-Anza kipindi kipya. Start a new session and use `$i-know-nothing` to select the guide if needed.
+Anza kipindi kipya. Start a new session and select `$i-know-nothing` if needed.
 
-**Njia nyingine · Alternatives** — Chagua njia moja tu. To avoid duplicates, install either the plugin or [i-know-nothing.zip](https://emmanuelmmanda.github.io/i-know-nothing-pages/i-know-nothing.zip). For the standalone skill, use **Plugins → Skills → Add → Upload from your computer** if available, or extract its folder into `~/.agents/skills/` for Codex. You can also read the [Kiswahili instructions](https://emmanuelmmanda.github.io/i-know-nothing-pages/i-know-nothing-sw.md) or [English instructions](https://emmanuelmmanda.github.io/i-know-nothing-pages/i-know-nothing-en.md) without installing.
+**Mfano wa mfumo wa kufua · Laundry order example**
 
-</details>
-
-<details>
-<summary>Kwa wanaojenga programu · Optional code and local setup</summary>
-
-Plugin ina msimbo wa kutengeneza tovuti za oda za dukani au za huduma ya kufua. Kwa kazi nyingine, AI itahitaji kujenga mfumo unaofaa. Kutengeneza na kuendesha faili hutegemea zana zinazopatikana kwenye gumzo lako.
-
-Extract the plugin ZIP and open `skills/i-know-nothing`. With Node.js 24, this example generates a local laundry order site. Other workflows need custom work by the AI. Execution depends on the available tools.
+Toa faili za [plugin ZIP](https://emmanuelmmanda.github.io/i-know-nothing-pages/i-know-nothing-plugin.zip) kwenye folda tupu. Fungua `skills/i-know-nothing` ukiwa na Node.js 24.
+Extract the plugin ZIP into an empty folder. From `skills/i-know-nothing` with Node.js 24, run these commands.
 
 ```sh
 node scripts/generate.mjs "Nataka tovuti ya kufua. Shati TSh 1,500 na suruali TSh 2,500." --out ./povu
@@ -89,21 +82,14 @@ node server.mjs staff
 node server.mjs
 ```
 
-Toa faili za ZIP kwenye folda tupu. Fungua `skills/i-know-nothing`. Unda akaunti ya mhudumu mara moja na uhifadhi nenosiri kwa siri. Hakiki bei na eneo katika `config.json`. Fungua [tovuti kwenye kompyuta yako](http://127.0.0.1:3030). Tumia taarifa za kubuni.
+Tumia taarifa za kubuni. Tunza nenosiri la mhudumu kwa siri. Jumla ya mashati mawili na suruali moja iwe TSh 5,500.
 
-Start in a clean extraction. Create staff once in a private terminal and keep the password out of chat. Try the local site as a customer and use a private window for staff. Check that two shirts and one pair of trousers total TSh 5,500. Stop with **Ctrl+C**. Repeating the generation command from the original folder creates `povu-2` with another layout. Run the tests and staff setup there, then start it with `node server.mjs 3031`.
+Create the staff account once. Keep the password private. Open [the local site](http://127.0.0.1:3030) as a customer and use a separate browser profile for staff. Two shirts and one pair of trousers should total TSh 5,500. Staff enter payments manually. Printing opens the browser dialog. Stop with **Ctrl+C**. Keep the data folder private.
 
-Mhudumu hurekodi malipo aliyopokea. The app records payments manually, takes visit requests and opens the browser print dialog. Review security, account recovery, backups and physical printing before real use. Keep populated `data/` folders private.
-
-| Kiswahili | English |
-| --- | --- |
-| [Mwongozo](https://emmanuelmmanda.github.io/i-know-nothing-pages/guide-sw.md) | [Handbook](https://emmanuelmmanda.github.io/i-know-nothing-pages/guide-en.md) |
-| [Faili za kuanzia za Codex](https://emmanuelmmanda.github.io/i-know-nothing-pages/codex-sw.zip) | [Codex starter files](https://emmanuelmmanda.github.io/i-know-nothing-pages/codex-en.zip) |
+[Hatua na mipaka · Local setup and limits](skills/i-know-nothing/scripts/RUN.md)
 
 </details>
 
-[Soma mwongozo wa AI · Read the AI guide](skills/i-know-nothing/SKILL.md) · [Nakili ukurasa utumie bila intaneti · Offline page](index.html)
-
-[Toa maoni · Suggest an improvement](https://github.com/EmmanuelMmanda/i-know-nothing-pages/issues/new) — Maoni ni ya umma. Use fictional examples only.
+[Toa maoni · Give feedback](https://github.com/EmmanuelMmanda/i-know-nothing-pages/issues/new) — Maoni ni ya umma. Use fictional examples only.
 
 **Sikujua. Sasa najua.** · *I knew nothing. And now I do.*

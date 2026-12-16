@@ -12,13 +12,21 @@
 2. Soma maelekezo. Badili unachotaka, kisha chagua **Nakili prompt**. Viungo vya GitHub vinanakiliwa pia.
 3. Bandika kwenye gumzo la AI unayotumia. Kagua maandishi kisha utume. Ukipata jibu, lijaribu.
 
-## Unataka kujaribu nini?
+## Nyumba ya wageni yenye vyumba sita mjini Moshi
 
-| Chagua | Kwa mfano, kwa nyumba ya wageni yenye vyumba sita |
+Chagua **Linganisha viwango** ili uone kazi utakayopata na jinsi ya kuijaribu.
+
+| Anza na | Kazi ya kujaribu |
 | --- | --- |
-| **3 · Toleo la kwanza** | Mgeni achague tarehe, aone jumla na aweke nafasi. Yeye na mhudumu waone namba moja ya ombi. |
-| **9 · Kila siku** | Jaribu kuhamisha mgeni hadi siku iliyojaa. Nafasi yake ya awali ibaki salama. |
-| **27 · Ukuaji** | Watu wawili waombe chumba cha mwisho kwa wakati mmoja. Mmoja tu athibitishiwe. Pima muda na makosa ya mapokezi. |
+| [3 · Anza](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/lodge-3) | Mgeni aweke nafasi kwa simu. Hakiki kuwa namba ya nafasi, tarehe na bei ni zilezile kwenye simu na mapokezi. |
+| [9 · Kila siku](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/lodge-9) | Hamisha mgeni na ukabidhi zamu. Chumba kingine kikijaa, nafasi ya awali na bei yake vibaki salama. |
+| [27 · Maamuzi](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/lodge-27) | Mgeni akighairi, mpe wa kwanza kwenye foleni dakika kumi. Muda ukiisha, mpe anayefuata. Pima idadi ya usiku ambao chumba kimepata mgeni tena. |
+
+**Una kazi ya awali?** Chagua **Nina 3** au **Nina 9**. Endelea kwenye gumzo lilelile au ambatisha nakala isiyo na taarifa binafsi. Chagua **Mwanzo** ukitaka kuanza upya.
+
+[3 → 9 · Ongeza dawati la mapokezi](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/lodge-3-9) · [9 → 27 · Jaza nafasi zilizoachwa wazi](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/lodge-9-27) · [3 → 27 · Fanya yote mawili](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/lodge-3-27)
+
+Kwenye **Marejeo**, chagua herufi ya hatua unayojaribu. Soma mfano wa *Chumba cha mwisho* hapo hapo. AI yako isipoweza kufungua GitHub, chagua **Nakili prompt na marejeo**.
 
 [Jaribu mfano wa Moshi](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/lodge-27) au [omba APK ya duka](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/orders-android). Katika **Hariri wazo**, eleza jambo la pekee unalotaka. Picha zako unaweza kuziambatisha kwenye gumzo la AI baada ya kujaribu toleo la kwanza.
 
@@ -48,7 +56,19 @@ Kuna tatizo? Chagua **Endelea na AI** kwenye ukurasa wa prompt yako. Andika *“
 2. Edit any line. Choose **Copy prompt** and paste it into your AI chat. The links travel with the text. If your AI cannot open GitHub, choose **References → Copy prompt and sources** to include the cited passages.
 3. Try the result. If something goes wrong, choose **Follow up** on the prompt page. Describe what happened and paste the new request into the same chat.
 
-**Choose how far to take the same idea.** At **3**, a guest books a room and the receptionist sees the same reference. At **9**, try changing the dates to a full night and check that the original reservation survives. At **27**, let two guests request the last room together. Check that one gets it and measure the time staff spend resolving conflicts.
+**One guesthouse, three different jobs.** Open **Compare levels** to see what to ask for and how to test it.
+
+| Choose | What you should be able to do |
+| --- | --- |
+| [3 · First result](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/lodge-3) | Book a room by phone. Match the reference, dates and price at reception. |
+| [9 · Daily use](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/lodge-9) | Move a guest and hand over a shift. A failed move must preserve the booking and rate. |
+| [27 · Decisions](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/lodge-27) | Refill a cancellation from a waitlist. Let one offer expire. Check that only the next guest gets the room and count the nights recovered. |
+
+**Already have a working result?** Choose **I have 3** or **I have 9** and continue in the same chat or attach a safe copy. Use **From scratch** to build the whole result at once.
+
+[3 → 9 · Add reception](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/lodge-3-9) · [9 → 27 · Recover cancellations](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/lodge-9-27) · [3 → 27 · Do both in order](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/lodge-3-27)
+
+In **References**, match the letter to your step. Open *The last room* to rehearse a cancellation with six rooms and two waiting guests.
 
 [Try the Moshi guesthouse](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/lodge-27) or [request an Android shop app](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/orders-android). In **Edit idea**, add a detail that must change how your product works. Attach your photos directly in the AI chat when ready. This page prepares instructions. Making an APK requires Android build tools. After the first trial, **Follow up** offers three next steps or space to describe what happened.
 

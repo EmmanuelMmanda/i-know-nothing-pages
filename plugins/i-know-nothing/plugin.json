@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "i-know-nothing",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "From a brief in Kiswahili or English, build and check usable software. Includes a local generator for service orders.",
   "author": {
     "name": "Emmanuel Mmanda",

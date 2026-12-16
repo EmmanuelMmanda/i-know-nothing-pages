@@ -12,6 +12,18 @@
 2. Soma maelekezo. Badili unachotaka, kisha chagua **Nakili prompt**. Viungo vya GitHub vinanakiliwa pia.
 3. Bandika kwenye gumzo la AI unayotumia. Kagua maandishi kisha utume. Ukipata jibu, lijaribu.
 
+## Unataka kujaribu nini?
+
+| Chagua | Kwa mfano, kwa nyumba ya wageni yenye vyumba sita |
+| --- | --- |
+| **3 · Toleo la kwanza** | Mgeni achague tarehe, aone jumla na aweke nafasi. Yeye na mhudumu waone namba moja ya ombi. |
+| **9 · Kila siku** | Jaribu kuhamisha mgeni hadi siku iliyojaa. Nafasi yake ya awali ibaki salama. |
+| **27 · Ukuaji** | Watu wawili waombe chumba cha mwisho kwa wakati mmoja. Mmoja tu athibitishiwe. Pima muda na makosa ya mapokezi. |
+
+[Jaribu mfano wa Moshi](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/lodge-27) au [omba APK ya duka](https://emmanuelmmanda.github.io/i-know-nothing-pages/#sw/idea/orders-android). Katika **Hariri wazo**, eleza jambo la pekee unalotaka. Picha zako unaweza kuziambatisha kwenye gumzo la AI baada ya kujaribu toleo la kwanza.
+
+Ukurasa huu huandaa prompt. Ili upate APK, AI yako inahitaji zana za kujenga programu ya Android. Ukishajaribu kazi uliyopewa, chagua **Endelea na AI**. Chagua hatua moja kati ya tatu au eleza kilichotokea. Bandika prompt mpya kwenye gumzo lilelile.
+
 ## Kwa nini viungo vinafaa?
 
 Tuseme umeandika malipo ya TSh 20,000 kwa oda ya TSh 50,000. Mtandao unakatika. Ukijaribu tena, malipo yatahesabiwa mara ngapi?
@@ -35,6 +47,10 @@ Kuna tatizo? Chagua **Endelea na AI** kwenye ukurasa wa prompt yako. Andika *“
 1. Choose **Create my prompt**. You get instructions for your AI, links to the relevant guides or tests and a way to check the result.
 2. Edit any line. Choose **Copy prompt** and paste it into your AI chat. The links travel with the text. If your AI cannot open GitHub, choose **References → Copy prompt and sources** to include the cited passages.
 3. Try the result. If something goes wrong, choose **Follow up** on the prompt page. Describe what happened and paste the new request into the same chat.
+
+**Choose how far to take the same idea.** At **3**, a guest books a room and the receptionist sees the same reference. At **9**, try changing the dates to a full night and check that the original reservation survives. At **27**, let two guests request the last room together. Check that one gets it and measure the time staff spend resolving conflicts.
+
+[Try the Moshi guesthouse](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/lodge-27) or [request an Android shop app](https://emmanuelmmanda.github.io/i-know-nothing-pages/#en/idea/orders-android). In **Edit idea**, add a detail that must change how your product works. Attach your photos directly in the AI chat when ready. This page prepares instructions. Making an APK requires Android build tools. After the first trial, **Follow up** offers three next steps or space to describe what happened.
 
 **Try [3 / 9 / 27](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/main/skills/i-know-nothing/references/engineering.md#english) on one order.** Ask nine questions at three stages. Here’s one about the balance. First, [record TSh 20,000 on a TSh 50,000 order](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/main/skills/i-know-nothing/references/order-book.md#english). Expect TSh 30,000 due. Then [reopen the order](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/d8f2a25b93430c2e97629e4acaaa6e7cb088a3eb/skills/i-know-nothing/scripts/src/journeys.test.mjs#L209-L233) after an interruption. Finally, simulate two [simultaneous requests for the same payment](https://github.com/EmmanuelMmanda/i-know-nothing-pages/blob/d8f2a25b93430c2e97629e4acaaa6e7cb088a3eb/skills/i-know-nothing/scripts/src/journeys.test.mjs#L174-L186). Check that it counts once. These examples show what to test. Run the checks on the work your AI delivers.
 

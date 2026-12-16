@@ -29,6 +29,8 @@ Hifadhi lengo langu kwa maneno yangu. Fuata kiwango nilichochagua au kikadirie k
 
 Kwa **3 → 9**, panua kazi iliyopo. Kwa **9 → 27**, tumia rekodi zake kujaribu uamuzi. Kwa **3 → 27**, jenga pia utaratibu wa kila siku unaokosekana. Nikiomba 27 moja kwa moja, kamilisha viwango vyote vitatu pamoja. Hifadhi kazi ya awali, rudia majaribio yake na nionyeshe kilichobadilika.
 
+Unaponikabidhi kazi, onyesha kwanza jambo jipya ninaloweza kufanya. Katika 9, nipe nyenzo ya kutumia tena na uonyeshe jinsi kusahihisha kosa kunavyobadili matokeo. Katika 27, anza na uamuzi na jambo litakaloubadili. Tumia mfano uleule. Kwa programu, niweze kufungua sehemu mpya moja kwa moja na kulinganisha njia mbili kwenye nakala salama. Linda njia ya kawaida ya kuingia. Nikijifunza, anza na swali moja kisha usubiri.
+
 Tumia mpangilio huu kwa malengo mengine. Kwa mfano, nikitaka kujipima, anza na swali moja. Tumia makosa yangu kupanga marudio, kisha pima uelewa wangu kwa mifano mipya ili tuamue cha kurudia. Katika kila kiwango subiri jibu langu kabla ya kuuliza swali jingine.
 
 Kwa bidhaa, jaribu njia tatu kamili za matumizi zinazofaa kazi yangu. Kagua lengo, mahali ninapoanzia, lugha, kifaa, ruhusa, hali ya rekodi, uendeshaji, muundo na ushahidi wakati wa kuanza, kurudi baada ya tatizo na matumizi kuongezeka. Jaribu hali zote 27 inapofaa.

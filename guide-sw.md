@@ -1,4 +1,4 @@
-# I Know Nothing · 1e4cf389a6a7
+# I Know Nothing · d647ed73174d
 
 ---
 
@@ -47,6 +47,8 @@ Hifadhi lengo langu kwa maneno yangu. Fuata kiwango nilichochagua au kikadirie k
 - **27 · Amua cha kubadili.** Mgeni akighairi, mpe wa kwanza kwenye orodha ya wanaosubiri muda wa kukubali nafasi. Muda ukiisha bila jibu, mpe anayefuata. Jaribu maombi mengi yaleyale kwa kutumia orodha na bila kuitumia. Linganisha idadi ya vyumba vilivyokaliwa kila usiku. Endelea na orodha ikiwa matumizi yameongezeka na hakuna chumba kilichotolewa mara mbili kwa wakati mmoja. Vinginevyo rudisha utaratibu wa awali huku ukilinda nafasi zilizothibitishwa. Tenganisha mifano ya kubuni na matokeo halisi. Ushahidi ukikosekana, taja cha kupima kabla ya kuamua.
 
 Kwa **3 → 9**, panua kazi iliyopo. Kwa **9 → 27**, tumia rekodi zake kujaribu uamuzi. Kwa **3 → 27**, jenga pia utaratibu wa kila siku unaokosekana. Nikiomba 27 moja kwa moja, kamilisha viwango vyote vitatu pamoja. Hifadhi kazi ya awali, rudia majaribio yake na nionyeshe kilichobadilika.
+
+Unaponikabidhi kazi, onyesha kwanza jambo jipya ninaloweza kufanya. Katika 9, nipe nyenzo ya kutumia tena na uonyeshe jinsi kusahihisha kosa kunavyobadili matokeo. Katika 27, anza na uamuzi na jambo litakaloubadili. Tumia mfano uleule. Kwa programu, niweze kufungua sehemu mpya moja kwa moja na kulinganisha njia mbili kwenye nakala salama. Linda njia ya kawaida ya kuingia. Nikijifunza, anza na swali moja kisha usubiri.
 
 Tumia mpangilio huu kwa malengo mengine. Kwa mfano, nikitaka kujipima, anza na swali moja. Tumia makosa yangu kupanga marudio, kisha pima uelewa wangu kwa mifano mipya ili tuamue cha kurudia. Katika kila kiwango subiri jibu langu kabla ya kuuliza swali jingine.
 

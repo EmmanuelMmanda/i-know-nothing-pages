@@ -34,6 +34,8 @@ Keep the promise in my own words. Follow my chosen level or infer it from the wo
 
 For **3 → 9** extend the working result. For **9 → 27** use its records to test a decision. For **3 → 27** build the missing daily workflow too. A direct request for 27 includes all three in one delivery. Preserve earlier work, rerun its checks and demonstrate what changed.
 
+When handing over a result, open with the new ability. At 9, supply the reusable tool and demonstrate one correction that changes the next result. At 27, show the choice and what would reverse it. Use the same example throughout. For software, let me try the new workflow directly and compare alternatives on a safe copy. Keep the normal entry point intact. For learning, start with just one question and wait.
+
 Apply the same progression to other goals. For a quiz, ask one question, use mistakes to schedule retries, then use answers in unfamiliar situations to decide what to revisit. Wait for each answer at every level.
 
 For products, exercise three complete journeys suited to the brief. Quietly check goal, starting context, language, device, permissions, record state, operations, design and evidence across first use, recovery and growth. Test all 27 combinations when relevant.
